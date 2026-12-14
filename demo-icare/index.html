@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iCare Prime – Klinik Gigi Spesialis Orthodontic, Implant &amp; Veneer di Bandung Utara</title>
+<meta name="description" content="iCare Prime di Jl. Prof. Dr. Sutami No.98, Sukasari, Bandung. Spesialis Orthodontic (Behel), Implant, Veneer, Scaling/Dental Spa, Bedah Mulut &amp; Gigi Anak. Buka setiap hari 09.00–21.00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;
+  --soft:#f4f7fb;
+  --navy:#0f1d33;
+  --navy2:#162947;
+  --sky:#0284c7;
+  --sky-soft:#e0f2fe;
+  --gold:#c69653;
+  --ink:#142033;
+  --muted:#56657a;
+  --line:#dce4ef;
+  --wa:#15803d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2{font-family:"Fraunces",Georgia,serif;letter-spacing:-.02em;line-height:1.12;margin:0}
+h1{font-size:clamp(2.1rem,4.6vw,3.35rem);font-weight:700}
+h2{font-size:clamp(1.65rem,3.6vw,2.35rem);font-weight:700}
+h3{font-family:"Plus Jakarta Sans",sans-serif;font-size:1.06rem;font-weight:800;margin:0;line-height:1.25}
+p{margin:0 0 1em}
+
+/* Demo bar */
+.demo-bar{background:#fef3c7;color:#78350f;text-align:center;font-size:.84rem;font-weight:600;padding:8px 14px;border-bottom:1px solid #fde68a}
+.demo-bar a{color:var(--navy);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* Header + SVG Logo */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.08}
+.brand-txt strong{font-family:"Fraunces",Georgia,serif;font-size:1.22rem;font-weight:700;color:var(--navy)}
+.brand-txt small{font-size:.64rem;font-weight:800;text-transform:uppercase;letter-spacing:.11em;color:var(--sky)}
+.nav-links{display:flex;gap:26px}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.92rem;color:var(--muted);transition:color .15s}
+.nav-links a:hover{color:var(--navy)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:.95rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;line-height:1.2;transition:transform .16s ease,background .16s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 14px 26px -12px rgba(21,128,61,.7)}
+.btn-wa:hover{background:#126a32}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-outline:hover{background:var(--soft)}
+
+/* Hero */
+.hero{position:relative;padding:54px 0 72px;overflow:hidden;background:radial-gradient(circle at 88% 12%, rgba(2,132,199,.1) 0%, transparent 45%), linear-gradient(180deg,#f8fbff 0%,#ffffff 100%)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:center}
+.g-badge{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;font-size:.85rem;font-weight:700;color:var(--navy);margin-bottom:18px;box-shadow:0 8px 20px -12px rgba(15,29,51,.25);text-decoration:none}
+.g-badge .stars{color:#f59e0b;letter-spacing:1px}
+.hero h1 em{font-style:italic;color:var(--sky)}
+.hero .lead{font-size:1.05rem;color:var(--muted);margin:18px 0 26px;max-width:52ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.hpill{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:.83rem;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.hpill b{color:var(--sky)}
+
+.hero-visual{position:relative}
+.hero-frame{border-radius:26px;overflow:hidden;background:var(--soft);aspect-ratio:4/4.2;border:1px solid var(--line);box-shadow:0 28px 56px -26px rgba(15,29,51,.4)}
+.hero-frame img{width:100%;height:100%;object-fit:cover}
+.hero-float{position:absolute;left:-18px;bottom:22px;max-width:320px;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:0 20px 40px -18px rgba(15,29,51,.38)}
+.hero-float .top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.hero-float strong{font-size:.92rem;color:var(--navy)}
+.hero-float span{display:block;font-size:.8rem;color:var(--muted)}
+.open-dot{display:inline-flex;align-items:center;gap:5px;background:#dcfce7;color:#166534;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.open-dot::before{content:"";width:7px;height:7px;border-radius:50%;background:#16a34a}
+
+/* Strip */
+.strip{background:var(--navy);color:#fff;padding:28px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.strip-item{border-left:3px solid var(--gold);padding-left:14px}
+.strip-item strong{display:block;font-size:.98rem;color:#fff;margin-bottom:2px}
+.strip-item span{font-size:.84rem;color:#cbd5e1}
+
+section{padding:76px 0}
+.sec-head{max-width:650px;margin-bottom:32px}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--sky);margin-bottom:8px}
+
+/* Treatments */
+.soft{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tab{background:#fff;border:1px solid var(--line);color:var(--muted);padding:9px 17px;border-radius:99px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .15s ease}
+.tab[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.srv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 8px 24px -20px rgba(15,29,51,.3)}
+.srv:hover{transform:translateY(-4px);box-shadow:0 20px 36px -22px rgba(15,29,51,.35)}
+.srv[hidden]{display:none}
+.srv-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.srv-icon{width:40px;height:40px;border-radius:12px;background:var(--sky-soft);color:var(--sky);display:grid;place-items:center;font-size:1.15rem}
+.srv-tag{font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:99px;background:var(--soft);color:var(--navy)}
+.srv h3{margin-bottom:8px}
+.srv p{color:var(--muted);font-size:.91rem;flex:1;margin-bottom:16px}
+.srv-foot{padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.srv-price{font-size:.82rem;font-weight:700;color:var(--navy)}
+.srv-link{font-size:.85rem;font-weight:800;color:var(--wa);text-decoration:none}
+.srv-link:hover{text-decoration:underline}
+
+/* Doctors */
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.doc-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:180px 1fr;box-shadow:0 12px 28px -22px rgba(15,29,51,.3)}
+.doc-photo{background:linear-gradient(180deg,#eef5fc 0%,#ffffff 100%);min-height:220px}
+.doc-photo img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.doc-body{padding:24px;display:flex;flex-direction:column;justify-content:center}
+.doc-role{display:inline-block;align-self:flex-start;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--sky);background:var(--sky-soft);padding:4px 10px;border-radius:99px;margin-bottom:10px}
+.doc-names{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px;font-size:.9rem;color:var(--ink);font-weight:600}
+.doc-names li::before{content:"• ";color:var(--gold);font-weight:800}
+
+/* Google Maps Reviews */
+.gmap-rev-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:start}
+.gmap-summary{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 14px 32px -22px rgba(15,29,51,.3)}
+.gmap-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.gmap-score-row{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.gmap-big{font-size:3rem;font-weight:800;line-height:1;color:var(--ink)}
+.gmap-stars{color:#fbbc04;font-size:1.15rem;letter-spacing:2px}
+.gmap-count{font-size:.84rem;color:var(--muted);font-weight:600}
+.bar-row{display:grid;grid-template-columns:28px 1fr 26px;align-items:center;gap:8px;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+.bar-track{height:8px;border-radius:99px;background:#eef2f6;overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;background:#fbbc04}
+.gmap-cards{display:grid;gap:14px}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 24px -20px rgba(15,29,51,.25)}
+.gcard-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.gcard-user{display:flex;align-items:center;gap:10px}
+.g-ava{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.82rem}
+.gcard-user strong{display:block;font-size:.88rem;line-height:1.2}
+.gcard-user span{font-size:.75rem;color:var(--muted)}
+.gcard p{margin:0;font-size:.9rem;color:var(--ink)}
+
+/* Booking & Map */
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 18px 38px -26px rgba(15,29,51,.35);display:flex;flex-direction:column}
+.form-grid{display:grid;gap:14px;margin-top:18px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:6px;font-size:.85rem;font-weight:700;color:var(--navy)}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:.94rem;color:var(--ink);background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sky)}
+
+.loc-panel{background:var(--navy);color:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 38px -24px rgba(15,29,51,.45)}
+.map-frame{width:100%;height:240px;border:0;display:block;background:#cbd5e1}
+.loc-body{padding:24px 26px;flex:1;display:flex;flex-direction:column}
+.hours{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.9rem}
+.hours td{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.hours td:last-child{text-align:right;font-weight:700;color:#7dd3fc}
+.fac-list{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.fac{background:rgba(255,255,255,.12);padding:4px 10px;border-radius:99px;font-size:.78rem;font-weight:600}
+
+footer{padding:32px 0 86px;text-align:center;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line)}
+.mob-bar{display:none}
+
+@media (max-width:920px){
+  .hero-grid,.doc-grid,.gmap-rev-wrap,.book-grid{grid-template-columns:1fr}
+  .hero-float{left:12px;right:12px;max-width:none;bottom:12px}
+  .srv-grid{grid-template-columns:repeat(2,1fr)}
+  .strip-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .nav-links{display:none}
+  .srv-grid,.form-row,.strip-grid{grid-template-columns:1fr}
+  .doc-card{grid-template-columns:1fr}
+  .doc-photo{height:220px}
+  section{padding:54px 0}
+  .mob-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:8px;border-radius:16px;border:1px solid var(--line);box-shadow:0 16px 32px -12px rgba(15,29,51,.45)}
+  .mob-bar .btn{padding:11px 12px;font-size:.86rem}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">
+  Contoh desain website <b>iCare Prime</b> oleh Labib Nashrulhaq.
+  <a href="https://wa.me/6285720276493?text=Halo%20kak%20Labib%20%F0%9F%99%8F%20Saya%20sudah%20lihat%20contoh%20website%20iCare%20Prime%20dan%20tertarik%20mengaktifkannya%20untuk%20klinik%20kami.%20Boleh%20minta%20info%20lengkapnya%3F" target="_blank" rel="noopener">Aktifkan website ini →</a>
+</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#atas" aria-label="Beranda iCare Prime">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="42" height="42" rx="12" fill="#0F1D33"/>
+        <path d="M15.5 13C12.8 13 11 15.2 11 18.2C11 22.8 13.6 29 16 29C17.4 29 18.2 26.2 19.2 24.4C19.9 23.2 22.1 23.2 22.8 24.4C23.8 26.2 24.6 29 26 29C28.4 29 31 22.8 31 18.2C31 15.2 29.2 13 26.5 13C24.4 13 22.8 14.1 21 14.1C19.2 14.1 17.6 13 15.5 13Z" stroke="#7DD3FC" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="29" cy="12" r="2.5" fill="#C69653"/>
+      </svg>
+      <span class="brand-txt">
+        <strong>iCare Prime</strong>
+        <small>Orthodontic • Implant • Veneer</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi">
+      <a href="#layanan">Perawatan</a>
+      <a href="#dokter">Tim Dokter</a>
+      <a href="#ulasan">Ulasan Google</a>
+      <a href="#booking">Lokasi &amp; Reservasi</a>
+    </nav>
+    <a class="btn btn-wa" href="#booking" style="padding:10px 16px;font-size:.88rem">Reservasi WA</a>
+  </div>
+</header>
+
+<main id="atas">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <a class="g-badge" href="https://maps.app.goo.gl/gj3o9PtdANTBnUUk7" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.8-5H1.2v3.1C3.2 21.4 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.2C.4 8.2 0 10.1 0 12s.4 3.8 1.2 5.4l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.2 2.6 1.2 6.6l4 3.1c1-2.9 3.7-4.9 6.8-4.9z"/></svg>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>5,0 (56 Ulasan Google)</span>
+        </a>
+        <h1>Perawatan Gigi Modern, Nyaman &amp; <em>Tanpa Rasa Sakit</em> di Bandung Utara</h1>
+        <p class="lead">Klinik gigi spesialis <b>Orthodontic, Implant, &amp; Veneer</b> di Jl. Prof. Dr. Sutami No.98, Sukasari. Peralatan modern, suasana nyaman, ramah anak, dan buka setiap hari hingga pukul 21.00.</p>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="#booking">Buat Janji via WhatsApp</a>
+          <a class="btn btn-outline" href="#layanan">Lihat Layanan Spesialis</a>
+        </div>
+        <div class="hero-pills">
+          <span class="hpill"><b>✓</b> Buka Setiap Hari 09.00–21.00</span>
+          <span class="hpill"><b>✓</b> Ruang Menyusui &amp; Ramah Anak</span>
+          <span class="hpill"><b>✓</b> Kartu Kredit, Debit &amp; NFC</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="https://images.pexels.com/photos/4269265/pexels-photo-4269265.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Ruang perawatan klinik gigi modern iCare Prime dengan peralatan terbaru" width="900" height="945">
+        </div>
+        <div class="hero-float">
+          <div class="top">
+            <strong>Jl. Prof. Dr. Sutami No.98</strong>
+            <span class="open-dot">Buka 09–21</span>
+          </div>
+          <span>Cabang Bandung Utara • Disarankan buat janji dulu</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Keunggulan iCare Prime">
+    <div class="wrap strip-grid">
+      <div class="strip-item">
+        <strong>Alat Modern &amp; Ruang Baru</strong>
+        <span>Klinik luas, bersih, nyaman, dengan peralatan gigi terkini</span>
+      </div>
+      <div class="strip-item">
+        <strong>Dokter Ramah &amp; Teliti</strong>
+        <span>Pengerjaan rapi, komunikasi jelas, dan nyaman untuk anak</span>
+      </div>
+      <div class="strip-item">
+        <strong>Admin Fast Respon</strong>
+        <span>Reservasi WhatsApp cepat, alur kedatangan tertata rapi</span>
+      </div>
+      <div class="strip-item">
+        <strong>Praktik Minggu Malam</strong>
+        <span>Tetap buka Senin–Minggu pukul 09.00–21.00 WIB</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="layanan" class="soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Layanan Spesialis &amp; Umum</span>
+        <h2>Solusi Lengkap Kesehatan &amp; Estetika Gigi</h2>
+        <p>Pilih kategori perawatan di bawah ini, lalu klik untuk menanyakan jadwal dokter atau estimasi biaya langsung lewat WhatsApp.</p>
+      </div>
+
+      <div class="tabs" role="group" aria-label="Filter perawatan">
+        <button class="tab" type="button" data-filter="all" aria-pressed="true">Semua Perawatan</button>
+        <button class="tab" type="button" data-filter="spesialis" aria-pressed="false">Estetik &amp; Spesialis</button>
+        <button class="tab" type="button" data-filter="rutin" aria-pressed="false">Perawatan Rutin &amp; Anak</button>
+      </div>
+
+      <div class="srv-grid">
+        <article class="srv" data-cat="spesialis">
+          <div class="srv-top"><span class="srv-icon">✨</span><span class="srv-tag">Spesialis</span></div>
+          <h3>Orthodontic (Behel Gigi)</h3>
+          <p>Perataan susunan gigi dan perbaikan gigitan secara terencana dengan kontrol berkala oleh dokter yang teliti dan komunikatif.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Konsultasi &amp; kontrol</span>
+            <a class="srv-link" href="#" data-ask="Orthodontic / Pasang Behel">Tanya Jadwal →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="spesialis">
+          <div class="srv-top"><span class="srv-icon">🦷</span><span class="srv-tag">Spesialis</span></div>
+          <h3>Dental Implant</h3>
+          <p>Solusi penggantian gigi hilang yang kokoh, tampak natural, dan nyaman untuk mengunyah dengan teknologi klinik terkini.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Evaluasi dokter spesialis</span>
+            <a class="srv-link" href="#" data-ask="Dental Implant">Tanya Estimasi →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="spesialis">
+          <div class="srv-top"><span class="srv-icon">💎</span><span class="srv-tag">Estetik</span></div>
+          <h3>Veneer Estetik</h3>
+          <p>Memperbaiki warna, bentuk, dan keselarasan senyum secara natural untuk tampilan gigi yang lebih cerah dan rapi.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Desain senyum natural</span>
+            <a class="srv-link" href="#" data-ask="Veneer Gigi">Tanya Estimasi →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="spesialis">
+          <div class="srv-top"><span class="srv-icon">🩺</span><span class="srv-tag">Bedah Mulut</span></div>
+          <h3>Spesialis Bedah Mulut</h3>
+          <p>Penanganan tindakan gigi impaksi (gigi bungsu) dan prosedur bedah mulut lainnya dengan pendekatan minimal rasa sakit.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Ditangani dokter spesialis</span>
+            <a class="srv-link" href="#" data-ask="Konsultasi Bedah Mulut">Tanya Jadwal →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="rutin">
+          <div class="srv-top"><span class="srv-icon">🫧</span><span class="srv-tag">Favorit Pasien</span></div>
+          <h3>Scaling &amp; Dental Spa</h3>
+          <p>Pembersihan karang gigi menyeluruh tanpa ngilu berlebih, membuat gigi lebih bersih, sehat, dan napas segar dengan harga terjangkau.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Harga terjangkau</span>
+            <a class="srv-link" href="#" data-ask="Scaling / Dental Spa">Booking Scaling →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="rutin">
+          <div class="srv-top"><span class="srv-icon">🧸</span><span class="srv-tag">Keluarga &amp; Anak</span></div>
+          <h3>Tambal Gigi &amp; Perawatan Anak</h3>
+          <p>Penambalan gigi berlubang yang rapi serta pemeriksaan gigi anak dengan dokter yang sabar, ramah, dan tidak menakutkan.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Ramah anak</span>
+            <a class="srv-link" href="#" data-ask="Tambal Gigi / Perawatan Gigi Anak">Tanya Jadwal →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dokter">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Tim Dokter iCare Prime</span>
+        <h2>Ditangani Dokter Berpengalaman &amp; Komunikatif</h2>
+        <p>Pasien memilih iCare Prime karena penjelasan prosedur yang detail, lembut saat tindakan, dan jadwal praktik fleksibel hingga hari Minggu.</p>
+      </div>
+      <div class="doc-grid">
+        <div class="doc-card">
+          <div class="doc-photo"><img src="img/dokter-2.jpg" alt="Ilustrasi tim dokter gigi iCare Prime"></div>
+          <div class="doc-body">
+            <span class="doc-role">Tim Dokter Gigi &amp; Spesialis</span>
+            <h3>Dokter Gigi Umum &amp; Spesialis</h3>
+            <ul class="doc-names">
+              <li>dr. Sharon &amp; dr. Alvina</li>
+              <li>drg. Rara (tersedia praktik hari Minggu)</li>
+              <li>drg. Stephanie &amp; Dr. Vania</li>
+            </ul>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="doc-photo"><img src="https://images.pexels.com/photos/7422520/pexels-photo-7422520.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Interior ruang perawatan iCare Prime yang bersih dan modern"></div>
+          <div class="doc-body">
+            <span class="doc-role">Standar Klinik</span>
+            <h3>Kenyamanan &amp; Teknologi Modern</h3>
+            <p style="margin:8px 0 0;font-size:.9rem;color:var(--muted)">Ruang perawatan steril dan modern, ruang menyusui untuk ibu, area parkir depan yang cukup luas, serta dukungan pembayaran Debit, Kredit, dan NFC.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ulasan" class="soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Terverifikasi di Google Maps</span>
+        <h2>Rating Sempurna 5,0 / 5 dari 56 Ulasan Pasien</h2>
+        <p>Ringkasan penilaian asli pasien di Google Maps iCare Prime (Jl. Prof. Dr. Sutami No.98, Bandung).</p>
+      </div>
+
+      <div class="gmap-rev-wrap">
+        <div class="gmap-summary">
+          <div class="gmap-head">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.8-5H1.2v3.1C3.2 21.4 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.2C.4 8.2 0 10.1 0 12s.4 3.8 1.2 5.4l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.2 2.6 1.2 6.6l4 3.1c1-2.9 3.7-4.9 6.8-4.9z"/></svg>
+            <strong>Google Maps Reviews</strong>
+          </div>
+          <div class="gmap-score-row">
+            <div class="gmap-big">5,0</div>
+            <div>
+              <div class="gmap-stars" aria-label="5 bintang">★★★★★</div>
+              <div class="gmap-count">Berdasarkan 56 ulasan asli</div>
+            </div>
+          </div>
+          <div class="bar-row"><span>5 ★</span><div class="bar-track"><div class="bar-fill" style="width:98.2%"></div></div><span>55</span></div>
+          <div class="bar-row"><span>4 ★</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span>1</span></div>
+          <div class="bar-row"><span>3 ★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+          <div class="bar-row"><span>2 ★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+          <div class="bar-row"><span>1 ★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+          <a class="btn btn-outline" style="width:100%;margin-top:16px" href="https://maps.app.goo.gl/gj3o9PtdANTBnUUk7" target="_blank" rel="noopener">Lihat 56 Ulasan Asli di Google Maps ↗</a>
+        </div>
+
+        <div class="gmap-cards">
+          <div class="gcard">
+            <div class="gcard-top">
+              <div class="gcard-user">
+                <div class="g-ava" aria-hidden="true">G</div>
+                <div><strong>Ringkasan Ulasan Google • Kualitas Tindakan</strong><span>Pasien iCare Prime Sutami</span></div>
+              </div>
+              <span style="color:#fbbc04;font-size:.9rem">★★★★★</span>
+            </div>
+            <p>Scaling bersih menyeluruh tanpa rasa sakit (*gapake sakit*), pengerjaan rapi dan cepat, serta dokter ramah untuk pasien anak.</p>
+          </div>
+          <div class="gcard">
+            <div class="gcard-top">
+              <div class="gcard-user">
+                <div class="g-ava" style="background:#0284c7" aria-hidden="true">G</div>
+                <div><strong>Ringkasan Ulasan Google • Klinik &amp; Alat</strong><span>Pasien iCare Prime Sutami</span></div>
+              </div>
+              <span style="color:#fbbc04;font-size:.9rem">★★★★★</span>
+            </div>
+            <p>Tempat baru, luas, dan alat serba canggih. Lokasi strategis di Bandung Utara dengan area parkir cukup luas.</p>
+          </div>
+          <div class="gcard">
+            <div class="gcard-top">
+              <div class="gcard-user">
+                <div class="g-ava" style="background:#15803d" aria-hidden="true">G</div>
+                <div><strong>Ringkasan Ulasan Google • Admin &amp; Biaya</strong><span>Pasien iCare Prime Sutami</span></div>
+              </div>
+              <span style="color:#fbbc04;font-size:.9rem">★★★★★</span>
+            </div>
+            <p>Admin WhatsApp dinilai fast respon, alur booking lancar, dan harga perawatan (seperti scaling) dinilai terjangkau.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap book-grid">
+      <div class="panel">
+        <span class="eyebrow">Reservasi Online</span>
+        <h2>Buat Janji Kunjungan via WhatsApp</h2>
+        <p style="color:var(--muted);font-size:.93rem;margin-top:8px">Disarankan membuat janji terlebih dahulu agar jadwal dokter sesuai pilihan Anda.</p>
+        <form class="form-grid" id="bkForm">
+          <label>
+            Nama Pasien
+            <input type="text" id="pNama" placeholder="Contoh: Nadia" required>
+          </label>
+          <div class="form-row">
+            <label>
+              Jenis Perawatan
+              <select id="pLayanan">
+                <option value="Scaling / Dental Spa">Scaling / Dental Spa</option>
+                <option value="Orthodontic (Behel Gigi)">Orthodontic (Behel Gigi)</option>
+                <option value="Veneer Estetik">Veneer Estetik</option>
+                <option value="Dental Implant">Dental Implant</option>
+                <option value="Spesialis Bedah Mulut">Spesialis Bedah Mulut</option>
+                <option value="Tambal Gigi / Perawatan Anak">Tambal Gigi / Perawatan Anak</option>
+                <option value="Konsultasi &amp; Cek Gigi">Konsultasi &amp; Cek Gigi</option>
+              </select>
+            </label>
+            <label>
+              Preferensi Waktu (Buka 09–21)
+              <select id="pJam">
+                <option value="Pagi (09.00 – 12.00)">Pagi (09.00 – 12.00)</option>
+                <option value="Siang (12.00 – 16.00)">Siang (12.00 – 16.00)</option>
+                <option value="Sore (16.00 – 18.30)">Sore (16.00 – 18.30)</option>
+                <option value="Malam (18.30 – 21.00)">Malam (18.30 – 21.00)</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Catatan / Pilihan Dokter (opsional)
+            <textarea id="pCatatan" rows="2" placeholder="Contoh: Ingin dengan drg. Rara hari Minggu / pasien anak"></textarea>
+          </label>
+          <button type="submit" class="btn btn-wa" style="width:100%;margin-top:4px">Kirim Reservasi ke WhatsApp</button>
+        </form>
+      </div>
+
+      <div class="loc-panel">
+        <iframe class="map-frame" title="Peta Lokasi iCare Prime Bandung" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=iCare%20Prime%20Jl.%20Prof.%20Dr.%20Sutami%20No.98%20Bandung&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+        <div class="loc-body">
+          <span class="eyebrow" style="color:#7dd3fc">Lokasi &amp; Jam Praktik</span>
+          <h3>iCare Prime — Bandung Utara</h3>
+          <p style="font-size:.92rem;color:#cbd5e1;margin:6px 0 12px">Jl. Prof. Dr. Sutami No.98, Sukarasa, Kec. Sukasari, Kota Bandung, Jawa Barat 40152</p>
+          <div class="fac-list">
+            <span class="fac">Kartu Kredit &amp; Debit</span>
+            <span class="fac">NFC Payment</span>
+            <span class="fac">Ruang Menyusui</span>
+            <span class="fac">Parkir Luas</span>
+          </div>
+          <table class="hours" aria-label="Jam buka iCare Prime">
+            <tr><td>Senin – Minggu</td><td>09.00 – 21.00 WIB</td></tr>
+            <tr><td>Reservasi</td><td>Disarankan buat janji dulu</td></tr>
+            <tr><td>WhatsApp / Telepon</td><td>0819-4401-9191</td></tr>
+          </table>
+          <a class="btn btn-outline" style="width:100%;margin-top:auto;border-color:#7dd3fc;background:transparent;color:#fff" href="https://maps.app.goo.gl/gj3o9PtdANTBnUUk7" target="_blank" rel="noopener">Buka Rute di Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="mob-bar">
+  <a class="btn btn-wa" href="#booking">Reservasi WA</a>
+  <a class="btn btn-outline" href="https://maps.app.goo.gl/gj3o9PtdANTBnUUk7" target="_blank" rel="noopener">Rute Maps ↗</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr">2026</span> iCare Prime • Jl. Prof. Dr. Sutami No.98, Sukasari, Bandung<br>
+    <small>Contoh desain website klinik gigi oleh Labib Nashrulhaq.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var WA_NO = "6281944019191";
+  var y = document.getElementById("yr");
+  if (y) y.textContent = new Date().getFullYear();
+
+  var tabs = document.querySelectorAll(".tab");
+  var cards = document.querySelectorAll(".srv");
+  tabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      var f = tab.dataset.filter;
+      tabs.forEach(function(t){ t.setAttribute("aria-pressed", String(t === tab)); });
+      cards.forEach(function(c){
+        c.hidden = !(f === "all" || c.dataset.cat === f);
+      });
+    });
+  });
+
+  document.querySelectorAll("[data-ask]").forEach(function(a){
+    a.href = "https://wa.me/" + WA_NO + "?text=" + encodeURIComponent("Halo iCare Prime, saya ingin bertanya jadwal dokter dan estimasi biaya untuk perawatan: " + a.dataset.ask + ". Terima kasih.");
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  var form = document.getElementById("bkForm");
+  if (form) {
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var nama = document.getElementById("pNama").value.trim();
+      var layanan = document.getElementById("pLayanan").value;
+      var jam = document.getElementById("pJam").value;
+      var cat = document.getElementById("pCatatan").value.trim();
+      var msg = "Halo iCare Prime, saya ingin membuat janji perawatan:\n"
+        + "• Nama: " + nama + "\n"
+        + "• Perawatan: " + layanan + "\n"
+        + "• Rencana Waktu: " + jam
+        + (cat ? "\n• Catatan: " + cat : "");
+      window.open("https://wa.me/" + WA_NO + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+    });
+  }
+})();
+</script>
+</body>
+</html>
