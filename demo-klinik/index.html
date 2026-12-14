@@ -113,11 +113,13 @@ section{padding:76px 0}
 .srv-link:hover{text-decoration:underline}
 
 /* Doctors */
-.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.doc-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;box-shadow:0 12px 28px -22px rgba(9,56,50,.35)}
-.doc-card img{width:120px;height:132px;border-radius:16px;object-fit:cover;object-position:top center;background:var(--soft)}
-.doc-role{display:inline-block;font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--teal);background:var(--soft);padding:3px 9px;border-radius:99px;margin-bottom:8px}
-.doc-card p{margin:8px 0 0;font-size:.9rem;color:var(--muted)}
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.doc-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 28px -22px rgba(9,56,50,.35)}
+.doc-photo{aspect-ratio:4/4.2;background:linear-gradient(180deg,#e6f4f1 0%,#f7fbfa 100%);overflow:hidden}
+.doc-photo img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.doc-body{padding:20px 22px 22px;flex:1}
+.doc-role{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--teal);background:var(--soft);padding:4px 10px;border-radius:99px;margin-bottom:8px}
+.doc-body p{margin:8px 0 0;font-size:.89rem;color:var(--muted)}
 
 /* Real Google Maps Reviews UI */
 .gmap-rev-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:start}
@@ -231,7 +233,7 @@ footer{padding:32px 0 86px;text-align:center;color:var(--muted);font-size:.86rem
 
       <div class="hero-visual">
         <div class="hero-frame">
-          <img src="https://images.pexels.com/photos/30722678/pexels-photo-30722678.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Dokter berhijab tersenyum ramah dengan stetoskop di klinik" width="900" height="990">
+          <img src="img/dokter-1.jpg" alt="Dokter Klinik Airanina Medika tersenyum ramah dengan stetoskop" width="668" height="1002">
         </div>
         <div class="hero-card-float">
           <div class="top">
@@ -353,19 +355,27 @@ footer{padding:32px 0 86px;text-align:center;color:var(--muted);font-size:.86rem
       </div>
       <div class="doc-grid">
         <div class="doc-card">
-          <img src="https://images.pexels.com/photos/30722678/pexels-photo-30722678.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dokter berhijab tersenyum dengan stetoskop">
-          <div>
+          <div class="doc-photo"><img src="img/dokter-1.jpg" alt="dr. Nina Agustina – Dokter Umum Klinik Airanina Medika"></div>
+          <div class="doc-body">
             <span class="doc-role">Dokter Umum</span>
             <h3>dr. Nina Agustina &amp; Tim Dokter</h3>
             <p>Konsultasi medis menyeluruh, ramah (*someah*), dan komunikatif dalam menjelaskan diagnosa serta pengobatan pasien.</p>
           </div>
         </div>
         <div class="doc-card">
-          <img src="https://images.pexels.com/photos/38250872/pexels-photo-38250872.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dokter muslimah dengan stetoskop di ruang praktik">
-          <div>
-            <span class="doc-role">Dokter Gigi &amp; Perawat</span>
-            <h3>Poli Gigi &amp; Tim Keperawatan</h3>
-            <p>Pelayanan perawatan gigi, ortodonti (behel), serta tim perawat yang sigap mendampingi pasien dengan nyaman.</p>
+          <div class="doc-photo"><img src="img/dokter-2.jpg" alt="Dokter Gigi Klinik Airanina Medika"></div>
+          <div class="doc-body">
+            <span class="doc-role">Poli Gigi &amp; Behel</span>
+            <h3>Dokter Gigi &amp; Ortodonti</h3>
+            <p>Pemeriksaan gigi keluarga, perawatan karang gigi, tambal, serta pemasangan dan kontrol rutin behel.</p>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="doc-photo"><img src="img/dokter-3.jpg" alt="Tim Dokter &amp; Tindakan Medis Klinik Airanina Medika"></div>
+          <div class="doc-body">
+            <span class="doc-role">Tindakan &amp; Keperawatan</span>
+            <h3>Tim Medis &amp; Perawat Klinik</h3>
+            <p>Pelayanan suntik vitamin, perawatan luka, dan tindakan bedah minor yang sigap, steril, dan nyaman.</p>
           </div>
         </div>
       </div>
