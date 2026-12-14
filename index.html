@@ -64,18 +64,22 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 .pts{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);margin-top:28px}
 .pts div{border-left:4px solid var(--pop);padding-left:16px}
 .pts p{margin:0;color:var(--muted)}
-.demos{display:grid;gap:18px;grid-template-columns:repeat(4,1fr);margin-top:28px}
-.demo{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none}
-.shot{height:130px;display:block}
-.shot svg{display:block;width:100%;height:100%}
-.shot i{display:block;border-radius:4px;background:rgba(255,255,255,.55);height:10px}
-.shot i.b{height:36px;background:rgba(255,255,255,.3)}
-.shot i.s{width:55%}
-.d1{background:#1d5c63}.d2{background:#b8512f}.d3{background:#4a4fa3}.d4{background:#22272f}
-.demo .tx{padding:14px 16px 16px}
-.demo h3{margin:0 0 4px;font-size:1rem}
-.demo p{margin:0;font-size:.88rem;color:var(--muted)}
-.tag{display:inline-block;margin-top:8px;font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.demos{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);margin-top:28px;align-items:stretch}
+.demo{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;height:100%}
+.shot{aspect-ratio:16/10;display:block;position:relative;background:#dfe8e2;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot-ai{background:linear-gradient(135deg,#0f2924 0%,#184a40 55%,#123c34 100%);display:flex;flex-direction:column;justify-content:center;padding:18px 20px;color:#fff}
+.shot-ai.purple{background:linear-gradient(135deg,#181b2c 0%,#292e4b 60%,#121521 100%)}
+.shot-ai .ai-badge{display:inline-block;align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:rgba(255,200,61,.18);color:var(--pop);border:1px solid rgba(255,200,61,.4);margin-bottom:8px}
+.shot-ai strong{font-size:1.15rem;line-height:1.2;display:block;margin-bottom:4px}
+.shot-ai span{font-size:.82rem;opacity:.82;line-height:1.35}
+.demo .tx{padding:18px;flex:1;display:flex;flex-direction:column}
+.demo h3{margin:0 0 6px;font-size:1.05rem}
+.demo p{margin:0 0 16px;font-size:.9rem;color:var(--muted);flex:1;line-height:1.5}
+.demo-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--soft);border:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.tag.live{background:#e7f6ec;border-color:#b7e3c5;color:#146c38}
+.tag.priv{background:#fff6db;border-color:#f5d57a;color:#7a5600}
 .pk{display:grid;gap:20px;grid-template-columns:repeat(3,1fr);margin-top:28px;align-items:stretch}
 .pkg{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
 .pkg.hot{border:3px solid var(--brand)}
@@ -115,8 +119,11 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:.9rem;text-align:center
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .chat{position:absolute;left:14px;top:14px;max-width:70%;background:#fff;color:#15271f;padding:10px 14px;border-radius:14px 14px 14px 4px;font-weight:700;font-size:.9rem;line-height:1.35;box-shadow:0 8px 20px -10px rgba(0,0,0,.5)}
 .chat.r{left:auto;right:14px;top:auto;bottom:58px;background:#d9fdd3;border-radius:14px 14px 4px 14px}
-.shot{height:150px;background:#dfe8e2}
-.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{padding:0 0 28px}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.proof-item strong{display:block;font-size:1.35rem;font-weight:800;color:var(--deep);line-height:1.15}
+.proof-item span{font-size:.86rem;color:var(--muted)}
+@media (max-width:760px){.proof-grid{grid-template-columns:repeat(2,1fr)}}
 .problem{background-image:linear-gradient(rgba(18,60,52,.9),rgba(18,60,52,.9)),url("https://images.pexels.com/photos/2159108/pexels-photo-2159108.jpeg?auto=compress&cs=tinysrgb&w=1400");background-size:cover;background-position:center}
 .final{background-image:linear-gradient(rgba(18,60,52,.88),rgba(18,60,52,.88)),url("https://images.pexels.com/photos/1233530/pexels-photo-1233530.jpeg?auto=compress&cs=tinysrgb&w=1400");background-size:cover;background-position:center}
 
@@ -157,7 +164,8 @@ section h2::after{content:"";display:block;width:52px;height:5px;border-radius:3
 @media (max-width:700px){.nav{display:none}}
 @media (max-width:520px){.dark{margin:0 8px;border-radius:22px}.about{padding:22px}}
 .demo{font:inherit;color:inherit;text-align:left;cursor:pointer;padding:0;width:100%}
-.demo .go{display:inline-block;margin:8px 0 0 10px;font-weight:800;font-size:.85rem;text-decoration:underline;text-underline-offset:3px}
+.demo .go{display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:.84rem;color:var(--brand);white-space:nowrap}
+.demo:hover .go{text-decoration:underline;text-underline-offset:3px}
 .pkg{position:relative}
 .pkg h3{padding-right:78px}
 .corner{position:absolute;top:-1px;right:-1px;background:var(--pop);color:var(--on-pop);text-align:center;padding:9px 15px 8px;border-radius:0 16px 0 16px;font-weight:800;font-size:1.4rem;line-height:1.05;box-shadow:0 8px 16px -10px rgba(18,60,52,.7)}
@@ -201,10 +209,13 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
   .btn:hover{transform:translateY(-2px)}
   details[open] > p{animation:buka .3s ease}
 }
+@media (max-width:940px){
+  .demos{grid-template-columns:repeat(2,1fr)}
+}
 @media (max-width:860px){
   .hero .wrap,.about{grid-template-columns:1fr}
   .pts,.pk{grid-template-columns:1fr}
-  .demos,.steps,.terms{grid-template-columns:1fr 1fr}
+  .steps,.terms{grid-template-columns:1fr 1fr}
   .ticket{transform:none}
 }
 @media (max-width:520px){
@@ -216,11 +227,11 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
 <script>if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<div class="topbar promo-only">Promo Landing Page <b>Rp 499 ribu</b> sampai 25 November 2026. Sisa slot: <b class="slots">10</b> dari 10.</div>
+<div class="topbar promo-only">Promo Akhir Tahun Landing Page <b>Rp 499 ribu</b> sampai 31 Desember 2026. Sisa slot: <b class="slots">5</b> dari 10.</div>
 <header>
   <div class="wrap">
     <a class="logo" href="#atas">Labib Nashrulhaq</a>
-    <nav class="nav" aria-label="Menu"><a href="#contoh">Contoh</a><a href="#paket">Paket</a><a href="#cara">Cara kerja</a><a href="#faq">FAQ</a></nav>
+    <nav class="nav" aria-label="Menu"><a href="#contoh">Portofolio</a><a href="#paket">Paket</a><a href="#cara">Cara kerja</a><a href="#faq">FAQ</a></nav>
     <a class="btn btn-line" href="https://wa.me/6285720276493?text=Halo%20kak%20Labib%20%F0%9F%99%8F%20Saya%20sudah%20lihat%20website%20kakak%20dan%20ingin%20bertanya%20soal%20pembuatan%20website%20untuk%20usaha%20saya.%20Boleh%20dibantu%20ya%20kak%3F%20Nanti%20saya%20ceritakan%20usahanya.%20Terima%20kasih." data-wa="umum" style="padding:10px 16px">Chat WhatsApp</a>
   </div>
 </header>
@@ -230,10 +241,10 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
   <div class="wrap">
     <div>
       <h1>Website untuk bisnismu, mulai <span class="price" data-n="Rp 800 ribu" data-p="Rp 499 ribu">Rp 499 ribu</span>.</h1>
-      <p class="lead">Landing page, company profile, dan katalog untuk UMKM dan bisnis lokal. Selesai dalam 3–5 hari untuk landing page, dengan kontrak tertulis sebelum mulai.</p>
+      <p class="lead">Landing page, company profile, katalog, hingga asisten AI untuk UMKM dan bisnis lokal. Selesai 3–5 hari untuk landing page, dengan kontrak tertulis sebelum mulai.</p>
       <div class="cta-row">
-        <a class="btn btn-wa" href="https://wa.me/6285720276493?text=Halo%20kak%20Labib%20%F0%9F%99%8F%20Saya%20sudah%20lihat%20website%20kakak%20dan%20ingin%20bertanya%20soal%20pembuatan%20website%20untuk%20usaha%20saya.%20Boleh%20dibantu%20ya%20kak%3F%20Nanti%20saya%20ceritakan%20usahanya.%20Terima%20kasih." data-wa="umum">Chat di WhatsApp</a>
-        <a class="btn btn-line" href="#paket">Lihat paket</a>
+        <a class="btn btn-wa" href="https://wa.me/6285720276493?text=Halo%20kak%20Labib%20%F0%9F%99%8F%20Saya%20sudah%20lihat%20website%20kakak%20dan%20ingin%20bertanya%20soal%20pembuatan%20website%20untuk%20usaha%20saya.%20Boleh%20dibantu%20ya%20kak%3F%20Nanti%20saya%20ceritakan%20usahanya.%20Terima%20kasih." data-wa="umum">Konsultasi Gratis di WhatsApp</a>
+        <a class="btn btn-line" href="#contoh">Lihat portofolio</a>
       </div>
       <ul class="trust"><li>Landing page 3–5 hari</li><li>Garansi bug 14 hari</li><li>Kontrak tertulis</li></ul>
     </div>
@@ -243,15 +254,22 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
 <div class="chat r">Buka 08.00–21.00, silakan mampir!</div>
 </figure>
 <aside class="ticket promo-only" aria-label="Promo">
-      <div class="tl">Promo sampai 25 November 2026</div>
+      <div class="tl">Promo sampai 31 Desember 2026</div>
       <span class="was">Rp 800.000</span>
       <span class="big">Rp 499.000</span>
       <div class="tl">Paket Landing Page, hemat 37%</div>
       <hr>
-      <p class="sm">Untuk 10 klien tercepat (dihitung dari DP). Sisa slot: <b class="slots">10</b> dari 10.</p>
+      <p class="sm">Untuk 10 klien tercepat (dihitung dari DP). Sisa slot: <b class="slots">5</b> dari 10.</p>
     </aside></div>
   </div>
 </section>
+
+<section class="proof" aria-label="Standar layanan"><div class="wrap"><div class="proof-grid">
+  <div class="proof-item"><strong>3–5 Hari</strong><span>Estimasi landing page selesai</span></div>
+  <div class="proof-item"><strong>100% Transparan</strong><span>Kontrak tertulis sebelum mulai</span></div>
+  <div class="proof-item"><strong>14 Hari</strong><span>Garansi perbaikan bug gratis</span></div>
+  <div class="proof-item"><strong>Mobile-First</strong><span>Cepat dibuka dari HP &amp; Google</span></div>
+</div></div></section>
 
 <section class="pro"><div class="wrap">
 <h3>Cocok untuk usaha seperti</h3>
@@ -272,13 +290,65 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
 
 <section id="contoh" class="warm">
   <div class="wrap">
-    <h2>Contoh tampilan</h2>
-    <p>Klik salah satu contoh untuk membukanya langsung di halaman ini, tanpa pindah tab. Kamu bisa melihat tampilan desktop dan HP.</p>
+    <h2>Portofolio &amp; contoh desain</h2>
+    <p>Lihat proyek yang sudah live maupun contoh desain interaktif. Untuk demo interaktif, kamu bisa langsung coba tampilan desktop dan HP tanpa pindah tab.</p>
     <div class="demos">
-      <button class="demo" type="button" data-demo="demo/barbershop.html" data-title="Salon dan barbershop" aria-haspopup="dialog"><div class="shot"><img src="https://images.pexels.com/photos/7697233/pexels-photo-7697233.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Barber memotong rambut pelanggan di barbershop" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div class="tx"><h3>Salon dan barbershop</h3><p>Daftar layanan, harga, dan tombol booking via WhatsApp.</p><span class="tag">Contoh desain</span><span class="go">Buka demo</span></div></button>
-      <button class="demo" type="button" data-demo="demo/kuliner.html" data-title="Kuliner dan rumah makan" aria-haspopup="dialog"><div class="shot"><img src="https://images.pexels.com/photos/37109660/pexels-photo-37109660/free-photo-of-padang-cuisine-display-in-jakarta-restaurant.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hidangan masakan Padang di rumah makan" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div class="tx"><h3>Kuliner</h3><p>Menu bergambar, lokasi di peta, dan pesan lewat WhatsApp.</p><span class="tag">Contoh desain</span><span class="go">Buka demo</span></div></button>
-      <button class="demo" type="button" data-demo="demo/properti.html" data-title="Properti" aria-haspopup="dialog"><div class="shot"><img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rumah dua lantai dengan halaman" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div class="tx"><h3>Properti</h3><p>Katalog unit dengan filter dan WhatsApp per unit.</p><span class="tag">Contoh desain</span><span class="go">Buka demo</span></div></button>
-      <a class="demo" href="https://luxury-car-autos.vercel.app" target="_blank" rel="noopener"><div class="shot"><img src="https://images.pexels.com/photos/2475808/pexels-photo-2475808.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mobil sport di ruang pamer" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div class="tx"><h3>Luxury Autos</h3><p>Katalog 12 mobil dengan filter dan form pertanyaan. Buka situsnya.</p><span class="tag">Proyek portofolio</span></div></a>
+      <a class="demo" href="https://sehatia-blush.vercel.app/" target="_blank" rel="noopener">
+        <div class="shot shot-ai">
+          <span class="ai-badge">AI Assistant • B2B UMKM</span>
+          <strong>Beresin AI</strong>
+          <span>CS WhatsApp 24 Jam &amp; Rekap Nota Otomatis</span>
+        </div>
+        <div class="tx">
+          <h3>Beresin — Asisten AI UMKM</h3>
+          <p>Web app asisten bisnis berbasis AI untuk bantu jawab chat pelanggan 24 jam dan rekap nota otomatis.</p>
+          <div class="demo-foot"><span class="tag live">Live di Vercel</span><span class="go">Buka situs ↗</span></div>
+        </div>
+      </a>
+      <a class="demo" href="https://luxury-car-autos-three.vercel.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="https://images.pexels.com/photos/2475808/pexels-photo-2475808.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mobil sport di ruang pamer" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="tx">
+          <h3>Luxury Autos</h3>
+          <p>Katalog 12 mobil premium dengan filter merek, harga, spesifikasi lengkap, dan form pertanyaan.</p>
+          <div class="demo-foot"><span class="tag live">Live di Vercel</span><span class="go">Buka situs ↗</span></div>
+        </div>
+      </a>
+      <a class="demo" href="https://wa.me/6285720276493" data-wa="ai" target="_blank" rel="noopener">
+        <div class="shot shot-ai purple">
+          <span class="ai-badge">Web App • AI Workspace</span>
+          <strong>AI Content Studio</strong>
+          <span>Generator Ide &amp; Script Multi-Platform</span>
+        </div>
+        <div class="tx">
+          <h3>AI Content &amp; Script Studio</h3>
+          <p>Aplikasi web internal bertema gelap untuk menyusun ide dan naskah konten multi-platform secara cepat.</p>
+          <div class="demo-foot"><span class="tag priv">Proyek Private</span><span class="go">Minta demo →</span></div>
+        </div>
+      </a>
+      <button class="demo" type="button" data-demo="demo/barbershop.html" data-title="Salon dan barbershop" aria-haspopup="dialog">
+        <div class="shot"><img src="https://images.pexels.com/photos/7697233/pexels-photo-7697233.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Barber memotong rambut pelanggan di barbershop" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="tx">
+          <h3>Rapi Barbershop &amp; Salon</h3>
+          <p>Daftar layanan, harga transparan, jam buka, dan form booking kursi langsung masuk ke WhatsApp.</p>
+          <div class="demo-foot"><span class="tag">Demo interaktif</span><span class="go">Buka demo</span></div>
+        </div>
+      </button>
+      <button class="demo" type="button" data-demo="demo/kuliner.html" data-title="Kuliner dan rumah makan" aria-haspopup="dialog">
+        <div class="shot"><img src="https://images.pexels.com/photos/37109660/pexels-photo-37109660/free-photo-of-padang-cuisine-display-in-jakarta-restaurant.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hidangan masakan Padang di rumah makan" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="tx">
+          <h3>Dapur Nusantara (Kuliner)</h3>
+          <p>Menu bergambar dengan tombol tambah pesanan, hitung total otomatis, dan kirim order ke WhatsApp.</p>
+          <div class="demo-foot"><span class="tag">Demo interaktif</span><span class="go">Buka demo</span></div>
+        </div>
+      </button>
+      <button class="demo" type="button" data-demo="demo/properti.html" data-title="Properti" aria-haspopup="dialog">
+        <div class="shot"><img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rumah dua lantai dengan halaman" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="tx">
+          <h3>Griya Asri Properti</h3>
+          <p>Katalog rumah &amp; apartemen dengan filter budget, simulasi cicilan KPR, dan WhatsApp per unit.</p>
+          <div class="demo-foot"><span class="tag">Demo interaktif</span><span class="go">Buka demo</span></div>
+        </div>
+      </button>
     </div>
   </div>
 </section>
@@ -286,7 +356,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
 <section id="paket" class="soft">
   <div class="wrap">
     <h2>Pilih paket, harga jelas di depan</h2>
-    <p class="promo-only">Harga promo berlaku sampai 25 November 2026 atau sampai 10 klien terpenuhi, mana yang lebih dulu.</p>
+    <p class="promo-only">Harga promo berlaku sampai 31 Desember 2026 atau sampai 10 klien terpenuhi, mana yang lebih dulu.</p>
     <div class="pk">
       <article class="pkg hot">
         <span class="corner promo-only" aria-label="Diskon 37 persen"><small>Promo</small>-37%</span>
@@ -338,15 +408,15 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
   </div>
 </section>
 
-<section class="promo-only dark">
+<section class="dark">
   <div class="wrap">
-    <h2>Syarat promo dan jaminan</h2>
+    <h2>Jaminan kerja &amp; ketentuan</h2>
     <ul class="terms">
-      <li>Promo sampai 25 November 2026 untuk 10 klien tercepat, dihitung dari DP yang diterima.</li>
-      <li>Harga promo terkunci jika DP masuk sebelum batas promo, pengerjaan boleh selesai sesudahnya.</li>
+      <li class="promo-only">Promo berlaku sampai 31 Desember 2026 untuk 10 klien tercepat, dihitung dari DP yang diterima.</li>
+      <li class="promo-only">Harga promo terkunci jika DP masuk sebelum batas promo, pengerjaan boleh selesai sesudahnya.</li>
       <li>Hasil boleh dipakai sebagai portofolio, dan kamu memberi ulasan jujur (tidak harus bintang lima).</li>
       <li>Garansi perbaikan bug 14 hari setelah website tayang.</li>
-      <li>Serah terima setelah pelunasan diterima.</li>
+      <li>Serah terima akses penuh setelah pelunasan diterima.</li>
       <li>DP tidak dikembalikan setelah pengerjaan dimulai.</li>
     </ul>
   </div>
@@ -391,9 +461,9 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
 
 <script>
 // Ubah angka ini setiap kali ada klien baru yang DP-nya masuk.
-var SLOTS_LEFT = 10;
+var SLOTS_LEFT = 5;
 (function(){
-  var end = new Date('2026-11-25T23:59:59+07:00');
+  var end = new Date('2026-12-31T23:59:59+07:00');
   var expired = new Date() > end || SLOTS_LEFT <= 0;
   document.querySelectorAll('.slots').forEach(function(el){ el.textContent = SLOTS_LEFT; });
   var y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
@@ -464,6 +534,7 @@ var SLOTS_LEFT = 10;
   var PK={lp:["paket Landing Page","Rp 499.000"],cp:["paket Company Profile","Rp 1.290.000"],kat:["paket Katalog/Properti","Rp 2.490.000"]};
   function pesan(k){
     var s=salam()+" kak Labib 🙏 ";
+    if(k==="ai")return s+"Saya sudah lihat portofolio AI Content & Script Studio di website kakak dan tertarik melihat demonya. Boleh dibantu ya kak? Terima kasih.";
     if(k==="konsul")return s+"Saya ingin berkonsultasi untuk website yang lebih lengkap (misalnya toko online, admin panel, atau chatbot AI). Boleh dibantu ya kak? Nanti saya jelaskan kebutuhannya. Terima kasih.";
     if(PK[k])return s+"Saya tertarik dengan "+PK[k][0]+(habis?"":" (promo "+PK[k][1]+")")+" yang ada di website. Boleh minta info lebih lanjut dan cara pemesanannya ya kak? Nanti saya ceritakan usaha saya. Terima kasih.";
     return s+"Saya sudah lihat website kakak dan ingin bertanya soal pembuatan website untuk usaha saya. Boleh dibantu ya kak? Nanti saya ceritakan usahanya. Terima kasih.";
