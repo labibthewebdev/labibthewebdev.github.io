@@ -64,7 +64,9 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 .pts{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);margin-top:28px}
 .pts div{border-left:4px solid var(--pop);padding-left:16px}
 .pts p{margin:0;color:var(--muted)}
-.demos{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);margin-top:28px;align-items:stretch}
+.demos{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);margin-top:16px;align-items:stretch}
+.demos.demos-2{grid-template-columns:repeat(2,1fr)}
+.demo-sub{margin:28px 0 0;font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--brand)}
 .demo{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;height:100%}
 .shot{aspect-ratio:16/10;display:block;position:relative;background:#dfe8e2;overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
@@ -215,7 +217,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
   .ticket{transform:none}
 }
 @media (max-width:520px){
-  .demos,.steps,.terms{grid-template-columns:1fr}
+  .demos,.demos.demos-2,.steps,.terms{grid-template-columns:1fr}
   section{padding:48px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -279,6 +281,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
   <div class="wrap">
     <h2>Portofolio &amp; contoh desain</h2>
     <p>Lihat proyek yang sudah live maupun contoh desain interaktif. Untuk demo interaktif, kamu bisa langsung coba tampilan desktop dan HP tanpa pindah tab.</p>
+    <h3 class="demo-sub">Proyek Live &amp; AI</h3>
     <div class="demos">
       <a class="demo" href="https://sehatia-blush.vercel.app/" target="_blank" rel="noopener">
         <div class="shot"><img src="https://images.pexels.com/photos/5622859/pexels-photo-5622859.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pemilik usaha UMKM Asia mengecek pesanan lewat ponsel di kafe" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Asisten AI UMKM</span></div>
@@ -304,11 +307,23 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
           <div class="demo-foot"><span class="tag priv">Proyek Private</span><span class="go">Minta demo →</span></div>
         </div>
       </a>
-      <button class="demo" type="button" data-demo="demo/barbershop.html" data-title="Salon dan barbershop" aria-haspopup="dialog">
-        <div class="shot"><img src="https://images.pexels.com/photos/7697233/pexels-photo-7697233.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Barber memotong rambut pelanggan di barbershop" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Barbershop &amp; Salon</span></div>
+    </div>
+
+    <h3 class="demo-sub">Demo Website Bisnis &amp; Klinik</h3>
+    <div class="demos demos-2">
+      <button class="demo" type="button" data-demo="demo-klinik/index.html" data-title="Klinik Airanina Medika" aria-haspopup="dialog">
+        <div class="shot"><img src="https://images.pexels.com/photos/7446987/pexels-photo-7446987.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dokter tersenyum ramah di ruang praktik klinik" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Klinik &amp; Kesehatan</span></div>
         <div class="tx">
-          <h3>Rapi Barbershop &amp; Salon</h3>
-          <p>Daftar layanan, harga transparan, jam buka, dan form booking kursi langsung masuk ke WhatsApp.</p>
+          <h3>Klinik Airanina Medika</h3>
+          <p>Website klinik medis &amp; gigi dengan filter poli, profil dokter, ulasan Google, dan booking antrean via WhatsApp.</p>
+          <div class="demo-foot"><span class="tag live">Demo Terbaru</span><span class="go">Buka demo</span></div>
+        </div>
+      </button>
+      <button class="demo" type="button" data-demo="demo/properti.html" data-title="Properti" aria-haspopup="dialog">
+        <div class="shot"><img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rumah dua lantai dengan halaman" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Properti &amp; KPR</span></div>
+        <div class="tx">
+          <h3>Griya Asri Properti</h3>
+          <p>Katalog rumah &amp; apartemen dengan filter budget, simulasi cicilan KPR, dan WhatsApp per unit.</p>
           <div class="demo-foot"><span class="tag">Demo interaktif</span><span class="go">Buka demo</span></div>
         </div>
       </button>
@@ -320,11 +335,11 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
           <div class="demo-foot"><span class="tag">Demo interaktif</span><span class="go">Buka demo</span></div>
         </div>
       </button>
-      <button class="demo" type="button" data-demo="demo/properti.html" data-title="Properti" aria-haspopup="dialog">
-        <div class="shot"><img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rumah dua lantai dengan halaman" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Properti &amp; KPR</span></div>
+      <button class="demo" type="button" data-demo="demo/barbershop.html" data-title="Salon dan barbershop" aria-haspopup="dialog">
+        <div class="shot"><img src="https://images.pexels.com/photos/7697233/pexels-photo-7697233.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Barber memotong rambut pelanggan di barbershop" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Barbershop &amp; Salon</span></div>
         <div class="tx">
-          <h3>Griya Asri Properti</h3>
-          <p>Katalog rumah &amp; apartemen dengan filter budget, simulasi cicilan KPR, dan WhatsApp per unit.</p>
+          <h3>Rapi Barbershop &amp; Salon</h3>
+          <p>Daftar layanan, harga transparan, jam buka, dan form booking kursi langsung masuk ke WhatsApp.</p>
           <div class="demo-foot"><span class="tag">Demo interaktif</span><span class="go">Buka demo</span></div>
         </div>
       </button>
