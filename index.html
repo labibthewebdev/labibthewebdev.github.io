@@ -68,11 +68,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 .demo{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;height:100%}
 .shot{aspect-ratio:16/10;display:block;position:relative;background:#dfe8e2;overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
-.shot-ai{background:linear-gradient(135deg,#0f2924 0%,#184a40 55%,#123c34 100%);display:flex;flex-direction:column;justify-content:center;padding:18px 20px;color:#fff}
-.shot-ai.purple{background:linear-gradient(135deg,#181b2c 0%,#292e4b 60%,#121521 100%)}
-.shot-ai .ai-badge{display:inline-block;align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:rgba(255,200,61,.18);color:var(--pop);border:1px solid rgba(255,200,61,.4);margin-bottom:8px}
-.shot-ai strong{font-size:1.15rem;line-height:1.2;display:block;margin-bottom:4px}
-.shot-ai span{font-size:.82rem;opacity:.82;line-height:1.35}
+.cat-pill{position:absolute;left:12px;top:12px;background:rgba(18,60,52,.88);color:#fff;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:99px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);letter-spacing:.01em}
 .demo .tx{padding:18px;flex:1;display:flex;flex-direction:column}
 .demo h3{margin:0 0 6px;font-size:1.05rem}
 .demo p{margin:0 0 16px;font-size:.9rem;color:var(--muted);flex:1;line-height:1.5}
@@ -294,11 +290,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
     <p>Lihat proyek yang sudah live maupun contoh desain interaktif. Untuk demo interaktif, kamu bisa langsung coba tampilan desktop dan HP tanpa pindah tab.</p>
     <div class="demos">
       <a class="demo" href="https://sehatia-blush.vercel.app/" target="_blank" rel="noopener">
-        <div class="shot shot-ai">
-          <span class="ai-badge">AI Assistant • B2B UMKM</span>
-          <strong>Beresin AI</strong>
-          <span>CS WhatsApp 24 Jam &amp; Rekap Nota Otomatis</span>
-        </div>
+        <div class="shot"><img src="https://images.pexels.com/photos/5622859/pexels-photo-5622859.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pemilik usaha UMKM Asia mengecek pesanan lewat ponsel di kafe" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Asisten AI UMKM</span></div>
         <div class="tx">
           <h3>Beresin — Asisten AI UMKM</h3>
           <p>Web app asisten bisnis berbasis AI untuk bantu jawab chat pelanggan 24 jam dan rekap nota otomatis.</p>
@@ -306,7 +298,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
         </div>
       </a>
       <a class="demo" href="https://luxury-car-autos-three.vercel.app/" target="_blank" rel="noopener">
-        <div class="shot"><img src="https://images.pexels.com/photos/2475808/pexels-photo-2475808.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mobil sport di ruang pamer" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="shot"><img src="https://images.pexels.com/photos/2475808/pexels-photo-2475808.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mobil sport di ruang pamer" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Otomotif &amp; Showroom</span></div>
         <div class="tx">
           <h3>Luxury Autos</h3>
           <p>Katalog 12 mobil premium dengan filter merek, harga, spesifikasi lengkap, dan form pertanyaan.</p>
@@ -314,11 +306,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
         </div>
       </a>
       <a class="demo" href="https://wa.me/6285720276493" data-wa="ai" target="_blank" rel="noopener">
-        <div class="shot shot-ai purple">
-          <span class="ai-badge">Web App • AI Workspace</span>
-          <strong>AI Content Studio</strong>
-          <span>Generator Ide &amp; Script Multi-Platform</span>
-        </div>
+        <div class="shot"><img src="https://images.pexels.com/photos/11025646/pexels-photo-11025646.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Studio produksi konten dan editing video dengan monitor dan mikrofon" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Konten &amp; AI Studio</span></div>
         <div class="tx">
           <h3>AI Content &amp; Script Studio</h3>
           <p>Aplikasi web internal bertema gelap untuk menyusun ide dan naskah konten multi-platform secara cepat.</p>
@@ -326,7 +314,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
         </div>
       </a>
       <button class="demo" type="button" data-demo="demo/barbershop.html" data-title="Salon dan barbershop" aria-haspopup="dialog">
-        <div class="shot"><img src="https://images.pexels.com/photos/7697233/pexels-photo-7697233.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Barber memotong rambut pelanggan di barbershop" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="shot"><img src="https://images.pexels.com/photos/7697233/pexels-photo-7697233.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Barber memotong rambut pelanggan di barbershop" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Barbershop &amp; Salon</span></div>
         <div class="tx">
           <h3>Rapi Barbershop &amp; Salon</h3>
           <p>Daftar layanan, harga transparan, jam buka, dan form booking kursi langsung masuk ke WhatsApp.</p>
@@ -334,7 +322,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
         </div>
       </button>
       <button class="demo" type="button" data-demo="demo/kuliner.html" data-title="Kuliner dan rumah makan" aria-haspopup="dialog">
-        <div class="shot"><img src="https://images.pexels.com/photos/37109660/pexels-photo-37109660/free-photo-of-padang-cuisine-display-in-jakarta-restaurant.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hidangan masakan Padang di rumah makan" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="shot"><img src="https://images.pexels.com/photos/37109660/pexels-photo-37109660/free-photo-of-padang-cuisine-display-in-jakarta-restaurant.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hidangan masakan Padang di rumah makan" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Kuliner Nusantara</span></div>
         <div class="tx">
           <h3>Dapur Nusantara (Kuliner)</h3>
           <p>Menu bergambar dengan tombol tambah pesanan, hitung total otomatis, dan kirim order ke WhatsApp.</p>
@@ -342,7 +330,7 @@ header.scrolled{box-shadow:0 10px 26px -18px rgba(18,60,52,.55)}
         </div>
       </button>
       <button class="demo" type="button" data-demo="demo/properti.html" data-title="Properti" aria-haspopup="dialog">
-        <div class="shot"><img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rumah dua lantai dengan halaman" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <div class="shot"><img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rumah dua lantai dengan halaman" width="600" height="400" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="cat-pill">Properti &amp; KPR</span></div>
         <div class="tx">
           <h3>Griya Asri Properti</h3>
           <p>Katalog rumah &amp; apartemen dengan filter budget, simulasi cicilan KPR, dan WhatsApp per unit.</p>
