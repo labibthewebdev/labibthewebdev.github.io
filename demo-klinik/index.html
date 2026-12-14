@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Klinik Airanina Medika – Klinik Keluarga &amp; Gigi di Sukasari, Bandung</title>
+<meta name="description" content="Klinik Airanina Medika di Jl. Sukahaji No.12, Sukasari, Bandung. Melayani Dokter Umum, Poli Gigi &amp; Behel, Suntik Vitamin, dan Bedah Minor. Buka setiap hari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;
+  --soft:#f2f8f6;
+  --teal:#0e534a;
+  --teal-dark:#083832;
+  --teal-light:#e4f2ef;
+  --ink:#132623;
+  --muted:#516863;
+  --line:#d6e5e1;
+  --gold:#f59e0b;
+  --wa:#15803d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,4.8vw,3.3rem);font-weight:800}
+h2{font-size:clamp(1.6rem,3.6vw,2.25rem);font-weight:800}
+h3{font-size:1.12rem;font-weight:700}
+p{margin:0 0 1em}
+
+/* Demo bar */
+.demo-bar{background:#fef3c7;color:#78350f;text-align:center;font-size:.85rem;font-weight:600;padding:8px 14px;border-bottom:1px solid #fde68a}
+.demo-bar a{color:#0e534a;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* Header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.08rem;color:var(--teal-dark)}
+.brand-mark{width:36px;height:36px;border-radius:10px;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.25rem;line-height:1}
+.nav-links{display:flex;gap:24px}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.94rem;color:var(--muted)}
+.nav-links a:hover{color:var(--teal)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;font-size:.96rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;line-height:1.2;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:var(--teal-dark)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 24px -12px rgba(21,128,61,.75)}
+.btn-wa:hover{background:#126a32}
+.btn-outline{border-color:var(--teal);color:var(--teal);background:#fff}
+.btn-outline:hover{background:var(--teal-light)}
+
+/* Hero */
+.hero{padding:52px 0 64px;background:radial-gradient(circle at 90% 10%, #e4f2ef 0%, transparent 45%), linear-gradient(180deg, #f8fcfb 0%, #ffffff 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+.rating-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-size:.86rem;font-weight:700;color:var(--teal-dark);margin-bottom:18px;box-shadow:0 6px 16px -10px rgba(14,83,74,.25)}
+.rating-pill .stars{color:var(--gold);letter-spacing:1px}
+.hero .lead{font-size:1.08rem;color:var(--muted);margin:16px 0 24px;max-width:54ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:24px;font-size:.9rem;font-weight:600;color:var(--muted)}
+.hero-meta span::before{content:"✓ ";color:var(--teal);font-weight:800}
+
+.hero-card{position:relative;border-radius:24px;overflow:hidden;background:var(--teal-light);aspect-ratio:4/4.3;box-shadow:0 24px 48px -24px rgba(8,56,50,.45)}
+.hero-card img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.hero-float{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:16px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid rgba(255,255,255,.7)}
+.hero-float strong{display:block;font-size:.95rem;color:var(--teal-dark)}
+.hero-float span{font-size:.82rem;color:var(--muted)}
+.open-badge{background:#dcfce7;color:#166534;font-size:.76rem;font-weight:800;padding:5px 10px;border-radius:99px;white-space:nowrap}
+
+/* Strip */
+.strip{background:var(--teal-dark);color:#fff;padding:24px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.strip-item strong{display:block;font-size:1.05rem;color:#99f6e4;margin-bottom:2px}
+.strip-item span{font-size:.86rem;color:#d1e7e3}
+
+section{padding:72px 0}
+.sec-head{max-width:620px;margin-bottom:32px}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin-bottom:8px}
+
+/* Filter & Services */
+.soft{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tab{background:#fff;border:1px solid var(--line);color:var(--muted);padding:9px 16px;border-radius:99px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .15s ease}
+.tab[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.srv{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.srv:hover{transform:translateY(-3px);box-shadow:0 16px 32px -22px rgba(8,56,50,.4)}
+.srv[hidden]{display:none}
+.srv-tag{display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:800;padding:4px 10px;border-radius:99px;background:var(--teal-light);color:var(--teal-dark);margin-bottom:12px}
+.srv h3{margin-bottom:8px}
+.srv p{color:var(--muted);font-size:.92rem;flex:1;margin-bottom:16px}
+.srv-foot{padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.srv-price{font-size:.84rem;font-weight:700;color:var(--teal-dark)}
+.srv-link{font-size:.86rem;font-weight:800;color:var(--wa);text-decoration:none}
+.srv-link:hover{text-decoration:underline}
+
+/* Doctors & Trust */
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.doc-card{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:center}
+.doc-card img{width:110px;height:110px;border-radius:16px;object-fit:cover;object-position:top}
+.doc-role{font-size:.82rem;font-weight:700;color:var(--teal);margin-bottom:4px}
+.doc-card p{margin:8px 0 0;font-size:.9rem;color:var(--muted)}
+
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.rev-stars{color:var(--gold);font-size:.95rem;margin-bottom:8px}
+.rev p{font-size:.92rem;color:var(--ink);margin-bottom:10px}
+.rev small{color:var(--muted);font-weight:600}
+
+/* Booking & Location */
+.book-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 16px 36px -26px rgba(8,56,50,.35)}
+.form-grid{display:grid;gap:14px;margin-top:18px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:6px;font-size:.86rem;font-weight:700;color:var(--teal-dark)}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:.95rem;color:var(--ink);background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
+
+.loc-box{background:var(--teal-dark);color:#fff;border-radius:20px;padding:28px}
+.loc-box h3{font-size:1.3rem;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:.92rem}
+.hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.hours td:last-child{text-align:right;font-weight:700;color:#99f6e4}
+.fac-list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.fac{background:rgba(255,255,255,.12);padding:5px 11px;border-radius:99px;font-size:.8rem;font-weight:600}
+
+footer{padding:30px 0 42px;text-align:center;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+
+@media (max-width:900px){
+  .hero-grid,.doc-grid,.book-grid{grid-template-columns:1fr}
+  .srv-grid,.rev-grid{grid-template-columns:repeat(2,1fr)}
+  .strip-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .nav-links{display:none}
+  .srv-grid,.rev-grid,.form-row,.strip-grid{grid-template-columns:1fr}
+  .doc-card{grid-template-columns:1fr;text-align:left}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">
+  Contoh desain website <b>Klinik Airanina Medika</b> oleh Labib Nashrulhaq.
+  <a href="https://wa.me/6285720276493?text=Halo%20kak%20Labib%20%F0%9F%99%8F%20Saya%20sudah%20lihat%20contoh%20website%20Klinik%20Airanina%20Medika%20dan%20tertarik%20mengaktifkannya%20untuk%20klinik%20kami.%20Boleh%20minta%20info%20lengkapnya%3F" target="_blank" rel="noopener">Aktifkan website ini →</a>
+</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#atas">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <span>Klinik Airanina Medika</span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi">
+      <a href="#layanan">Layanan</a>
+      <a href="#dokter">Tim Dokter</a>
+      <a href="#ulasan">Ulasan</a>
+      <a href="#booking">Lokasi &amp; Daftar</a>
+    </nav>
+    <a class="btn btn-wa" href="#booking" style="padding:10px 16px;font-size:.9rem">Daftar via WA</a>
+  </div>
+</header>
+
+<main id="atas">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="rating-pill">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>5,0 / 5 dari 66 Ulasan Google Maps</span>
+        </div>
+        <h1>Klinik Keluarga &amp; Gigi Terpercaya di Sukasari, Bandung</h1>
+        <p class="lead">Pelayanan dokter umum, dokter gigi &amp; behel, suntik vitamin, hingga tindakan bedah minor dengan dokter yang ramah, teliti, dan biaya terjangkau. Buka setiap hari termasuk hari Minggu.</p>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="#booking">Daftar / Konsultasi WhatsApp</a>
+          <a class="btn btn-outline" href="#layanan">Lihat Layanan Klinik</a>
+        </div>
+        <div class="hero-meta">
+          <span>Buka Setiap Hari</span>
+          <span>Parkir Gratis di Lokasi</span>
+          <span>Ramah Pengguna Kursi Roda</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.pexels.com/photos/7446987/pexels-photo-7446987.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Dokter tersenyum ramah di ruang praktik klinik" width="900" height="960">
+        <div class="hero-float">
+          <div>
+            <strong>Jl. Sukahaji No.12, Sukasari</strong>
+            <span>Senin–Sabtu 08.00–20.00 • Minggu 14.00–20.00</span>
+          </div>
+          <span class="open-badge">Buka Tiap Hari</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Keunggulan Klinik">
+    <div class="wrap strip-grid">
+      <div class="strip-item">
+        <strong>Dokter Ramah &amp; Teliti</strong>
+        <span>Penjelasan kondisi jelas dan tidak terburu-buru</span>
+      </div>
+      <div class="strip-item">
+        <strong>Biaya Terjangkau</strong>
+        <span>Konsultasi &amp; tindakan transparan untuk keluarga</span>
+      </div>
+      <div class="strip-item">
+        <strong>Pelayanan Cepat</strong>
+        <span>Proses pendaftaran mudah lewat WhatsApp</span>
+      </div>
+      <div class="strip-item">
+        <strong>Bersih &amp; Nyaman</strong>
+        <span>Parkir gratis &amp; akses kursi roda tersedia</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="layanan" class="soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Poli &amp; Layanan</span>
+        <h2>Layanan Medis &amp; Gigi untuk Keluarga Anda</h2>
+        <p>Pilih kategori layanan di bawah ini, lalu klik untuk menanyakan jadwal dokter atau estimasi biaya langsung lewat WhatsApp.</p>
+      </div>
+
+      <div class="tabs" role="group" aria-label="Filter layanan">
+        <button class="tab" type="button" data-filter="all" aria-pressed="true">Semua Layanan</button>
+        <button class="tab" type="button" data-filter="umum" aria-pressed="false">Poli Umum</button>
+        <button class="tab" type="button" data-filter="gigi" aria-pressed="false">Poli Gigi</button>
+        <button class="tab" type="button" data-filter="tindakan" aria-pressed="false">Vitamin &amp; Tindakan</button>
+      </div>
+
+      <div class="srv-grid">
+        <article class="srv" data-cat="umum">
+          <span class="srv-tag">Poli Umum</span>
+          <h3>Konsultasi Dokter Umum &amp; Rawat Jalan</h3>
+          <p>Pemeriksaan kesehatan umum untuk anak dan dewasa, penanganan keluhan harian, serta peresepan obat dengan penjelasan menyeluruh.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Biaya terjangkau</span>
+            <a class="srv-link" href="#" data-ask="Konsultasi Dokter Umum">Tanya Jadwal →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="gigi">
+          <span class="srv-tag">Poli Gigi</span>
+          <h3>Perawatan Gigi &amp; Pemasangan Behel</h3>
+          <p>Pemeriksaan kesehatan gigi &amp; mulut, pembersihan karang gigi, penambalan, serta pemasangan dan kontrol rutin behel (ortodonti).</p>
+          <div class="srv-foot">
+            <span class="srv-price">Tersedia drg. praktik</span>
+            <a class="srv-link" href="#" data-ask="Poli Gigi / Pemasangan Behel">Tanya Estimasi →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="tindakan">
+          <span class="srv-tag">Imun &amp; Stamina</span>
+          <h3>Suntik Vitamin &amp; Booster</h3>
+          <p>Layanan suntik vitamin (seperti Neo Plus Vitamin) untuk membantu pemulihan tubuh, daya tahan, dan kebugaran aktivitas harian.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Konsultasi dokter dulu</span>
+            <a class="srv-link" href="#" data-ask="Suntik Vitamin / Booster">Tanya Biaya →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="tindakan">
+          <span class="srv-tag">Tindakan Medis</span>
+          <h3>Bedah Minor &amp; Perawatan Luka</h3>
+          <p>Penanganan tindakan medis ringan secara steril seperti perawatan luka dan pengangkatan kista ateroma oleh tenaga medis berpengalaman.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Ditangani steril</span>
+            <a class="srv-link" href="#" data-ask="Tindakan Bedah Minor">Konsultasi →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="umum">
+          <span class="srv-tag">Layanan Keluarga</span>
+          <h3>Informasi Layanan Lain &amp; Cek Lab</h3>
+          <p>Ingin tanya ketersediaan pemeriksaan spesifik (seperti cek darah, surat keterangan sehat, atau layanan lainnya)? Hubungi admin langsung.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Respon cepat via WA</span>
+            <a class="srv-link" href="#" data-ask="Informasi Layanan Klinik">Tanya Admin →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="umum gigi tindakan">
+          <span class="srv-tag">Pendaftaran Cepat</span>
+          <h3>Booking Antrean Sebelum Datang</h3>
+          <p>Konfirmasi jadwal kedatangan Anda lewat WhatsApp sebelum berangkat agar waktu tunggu di klinik lebih singkat dan nyaman.</p>
+          <div class="srv-foot">
+            <span class="srv-price">0813-9000-7277</span>
+            <a class="srv-link" href="#booking">Isi Form Booking →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dokter">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Tenaga Medis</span>
+        <h2>Ditangani Dokter &amp; Perawat yang Ramah</h2>
+        <p>Pasien merasa nyaman karena setiap keluhan didengarkan dan dijelaskan dengan sabar.</p>
+      </div>
+      <div class="doc-grid">
+        <div class="doc-card">
+          <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Ilustrasi dokter wanita ramah di klinik">
+          <div>
+            <div class="doc-role">Dokter Umum</div>
+            <h3>dr. Nina Agustina &amp; Tim Dokter</h3>
+            <p>Konsultasi medis menyeluruh, ramah (*someah*), dan komunikatif dalam menjelaskan diagnosa serta pengobatan pasien.</p>
+          </div>
+        </div>
+        <div class="doc-card">
+          <img src="https://images.pexels.com/photos/18096593/pexels-photo-18096593.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Ilustrasi dokter gigi dan perawat klinik">
+          <div>
+            <div class="doc-role">Dokter Gigi &amp; Tim Perawat</div>
+            <h3>Poli Gigi &amp; Tindakan Keperawatan</h3>
+            <p>Pelayanan perawatan gigi, ortodonti (behel), serta tim perawat yang sigap dan membantu pasien dengan nyaman.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ulasan" class="soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Kepercayaan Pasien</span>
+        <h2>Rating 5,0 / 5 di Google Maps (66 Ulasan)</h2>
+        <p>Rangkuman hal yang paling sering diapresiasi oleh pasien yang sudah berobat di Klinik Airanina Medika.</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev">
+          <div class="rev-stars" aria-label="5 bintang">★★★★★</div>
+          <p>“Dokternya sangat ramah, sabar, dan menjelaskan kondisi secara detail tanpa terburu-buru. Perawatnya juga sigap membantu.”</p>
+          <small>Tema Ulasan Pasien • Poli Umum</small>
+        </div>
+        <div class="rev">
+          <div class="rev-stars" aria-label="5 bintang">★★★★★</div>
+          <p>“Pelayanan cepat, tempatnya bersih dan nyaman. Lokasinya mudah dijangkau di area Sukahaji dan parkirnya gratis.”</p>
+          <small>Tema Ulasan Pasien • Fasilitas &amp; Akses</small>
+        </div>
+        <div class="rev">
+          <div class="rev-stars" aria-label="5 bintang">★★★★★</div>
+          <p>“Biaya berobat dan tindakan terjangkau. Cocok untuk pemeriksaan rutin keluarga maupun perawatan gigi dan behel.”</p>
+          <small>Tema Ulasan Pasien • Harga &amp; Layanan</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap book-grid">
+      <div class="panel">
+        <span class="eyebrow">Pendaftaran Online</span>
+        <h2>Buat Janji / Tanya Biaya via WhatsApp</h2>
+        <p style="color:var(--muted);font-size:.94rem;margin-top:8px">Isi data singkat di bawah, lalu pesan akan otomatis terformat ke WhatsApp Klinik Airanina Medika.</p>
+        <form class="form-grid" id="bkForm">
+          <label>
+            Nama Pasien
+            <input type="text" id="pNama" placeholder="Contoh: Ibu Sari" required>
+          </label>
+          <div class="form-row">
+            <label>
+              Pilih Poli / Layanan
+              <select id="pPoli">
+                <option value="Poli Umum &amp; Konsultasi">Poli Umum &amp; Konsultasi</option>
+                <option value="Poli Gigi &amp; Behel">Poli Gigi &amp; Behel</option>
+                <option value="Suntik Vitamin / Booster">Suntik Vitamin / Booster</option>
+                <option value="Tindakan Bedah Minor">Tindakan Bedah Minor</option>
+                <option value="Tanya Estimasi Biaya / Layanan Lain">Tanya Estimasi Biaya / Layanan Lain</option>
+              </select>
+            </label>
+            <label>
+              Perkiraan Jam Kunjungan
+              <select id="pJam">
+                <option value="Pagi (08.00 – 12.00)">Pagi (08.00 – 12.00)</option>
+                <option value="Siang (12.00 – 16.00)">Siang (12.00 – 16.00)</option>
+                <option value="Sore/Malam (16.00 – 20.00)">Sore/Malam (16.00 – 20.00)</option>
+                <option value="Minggu Sore (14.00 – 20.00)">Minggu Sore (14.00 – 20.00)</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Keluhan atau Pertanyaan Singkat (opsional)
+            <textarea id="pCatatan" rows="2" placeholder="Contoh: Mau kontrol behel / tanya biaya konsultasi"></textarea>
+          </label>
+          <button type="submit" class="btn btn-wa" style="width:100%">Kirim Pendaftaran ke WhatsApp</button>
+        </form>
+      </div>
+
+      <div class="loc-box">
+        <span class="eyebrow" style="color:#99f6e4">Lokasi &amp; Jam Praktik</span>
+        <h3>Klinik Airanina Medika</h3>
+        <p style="font-size:.94rem;color:#d1e7e3;margin-bottom:14px">Jl. Sukahaji No.12, Sukarasa, Kec. Sukasari, Kota Bandung, Jawa Barat 40152</p>
+        <div class="fac-list">
+          <span class="fac">Parkir Gratis</span>
+          <span class="fac">Akses Kursi Roda</span>
+          <span class="fac">Toilet Bersih</span>
+        </div>
+        <table class="hours" aria-label="Jam buka klinik">
+          <tr><td>Senin – Sabtu</td><td>08.00 – 20.00 WIB</td></tr>
+          <tr><td>Minggu</td><td>14.00 – 20.00 WIB</td></tr>
+          <tr><td>Telepon / WhatsApp</td><td>0813-9000-7277</td></tr>
+        </table>
+        <a class="btn btn-outline" style="width:100%;border-color:#99f6e4;background:transparent;color:#fff" href="https://maps.app.goo.gl/dcQts88v5bUiFgEaA" target="_blank" rel="noopener">Buka Rute di Google Maps ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr">2026</span> Klinik Airanina Medika • Jl. Sukahaji No.12, Sukasari, Bandung<br>
+    <small>Contoh desain website klinik oleh Labib Nashrulhaq.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var WA_NO = "6281390007277";
+  var y = document.getElementById("yr");
+  if (y) y.textContent = new Date().getFullYear();
+
+  // Filter layanan
+  var tabs = document.querySelectorAll(".tab");
+  var cards = document.querySelectorAll(".srv");
+  tabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      var f = tab.dataset.filter;
+      tabs.forEach(function(t){ t.setAttribute("aria-pressed", String(t === tab)); });
+      cards.forEach(function(c){
+        var cats = (c.dataset.cat || "").split(" ");
+        c.hidden = !(f === "all" || cats.indexOf(f) !== -1);
+      });
+    });
+  });
+
+  // Tanya per layanan via WA
+  document.querySelectorAll("[data-ask]").forEach(function(a){
+    a.href = "https://wa.me/" + WA_NO + "?text=" + encodeURIComponent("Halo Klinik Airanina Medika, saya ingin bertanya informasi jadwal dan estimasi biaya untuk layanan: " + a.dataset.ask + ". Terima kasih.");
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  // Form booking WA
+  var form = document.getElementById("bkForm");
+  if (form) {
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var nama = document.getElementById("pNama").value.trim();
+      var poli = document.getElementById("pPoli").value;
+      var jam = document.getElementById("pJam").value;
+      var cat = document.getElementById("pCatatan").value.trim();
+      var msg = "Halo Klinik Airanina Medika, saya ingin mendaftar / konsultasi:\n"
+        + "• Nama: " + nama + "\n"
+        + "• Layanan: " + poli + "\n"
+        + "• Rencana Kunjungan: " + jam
+        + (cat ? "\n• Catatan: " + cat : "");
+      window.open("https://wa.me/" + WA_NO + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+    });
+  }
+})();
+</script>
+</body>
+</html>
