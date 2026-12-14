@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dream Clinic – Klinik Medis, Gigi &amp; Infus Vitamin di Gegerkalong, Bandung</title>
+<meta name="description" content="Dream Clinic di Ruko Pondok Hijau, Gegerkalong, Sukasari, Bandung (dekat UPI). Melayani Poli Umum, Poli Gigi, Infus Imun Booster, Home Care, Cek Lab &amp; Vaksinasi. Rating 4,9 dari 139 ulasan Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdfcfb;
+  --soft:#f2f6f5;
+  --deep:#123532;
+  --teal:#0d6e65;
+  --accent:#d97706;
+  --ink:#162422;
+  --muted:#536663;
+  --line:#d8e3e0;
+  --wa:#15803d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2{font-family:"Fraunces",Georgia,serif;letter-spacing:-.02em;line-height:1.12;margin:0}
+h1{font-size:clamp(2.1rem,4.6vw,3.3rem);font-weight:700}
+h2{font-size:clamp(1.65rem,3.6vw,2.35rem);font-weight:700}
+h3{font-family:"Plus Jakarta Sans",sans-serif;font-size:1.06rem;font-weight:800;margin:0;line-height:1.25}
+p{margin:0 0 1em}
+
+/* Demo bar */
+.demo-bar{background:#fef3c7;color:#78350f;text-align:center;font-size:.84rem;font-weight:600;padding:8px 14px;border-bottom:1px solid #fde68a}
+.demo-bar a{color:var(--deep);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* Header + SVG Logo */
+header{position:sticky;top:0;z-index:40;background:rgba(253,252,251,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.08}
+.brand-txt strong{font-family:"Fraunces",Georgia,serif;font-size:1.22rem;font-weight:700;color:var(--deep)}
+.brand-txt small{font-size:.64rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--teal)}
+.nav-links{display:flex;gap:24px}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.92rem;color:var(--muted);transition:color .15s}
+.nav-links a:hover{color:var(--deep)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:.95rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;line-height:1.2;transition:transform .16s ease,background .16s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 14px 26px -12px rgba(21,128,61,.7)}
+.btn-wa:hover{background:#126a32}
+.btn-outline{border-color:var(--deep);color:var(--deep);background:#fff}
+.btn-outline:hover{background:var(--soft)}
+
+/* Hero */
+.hero{position:relative;padding:54px 0 72px;overflow:hidden;background:radial-gradient(circle at 88% 12%, rgba(13,110,101,.1) 0%, transparent 45%), linear-gradient(180deg,#f7faf9 0%,#fdfcfb 100%)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:center}
+.g-badge{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;font-size:.85rem;font-weight:700;color:var(--deep);margin-bottom:18px;box-shadow:0 8px 20px -12px rgba(18,53,50,.25);text-decoration:none}
+.g-badge .stars{color:#f59e0b;letter-spacing:1px}
+.hero h1 em{font-style:italic;color:var(--teal)}
+.hero .lead{font-size:1.05rem;color:var(--muted);margin:18px 0 26px;max-width:52ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.hpill{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:.83rem;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.hpill b{color:var(--teal)}
+
+.hero-visual{position:relative}
+.hero-frame{border-radius:26px;overflow:hidden;background:var(--soft);aspect-ratio:4/4.2;border:1px solid var(--line);box-shadow:0 28px 56px -26px rgba(18,53,50,.4)}
+.hero-frame img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.hero-float{position:absolute;left:-18px;bottom:22px;max-width:320px;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:0 20px 40px -18px rgba(18,53,50,.38)}
+.hero-float .top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.hero-float strong{font-size:.92rem;color:var(--deep)}
+.hero-float span{display:block;font-size:.8rem;color:var(--muted)}
+.open-dot{display:inline-flex;align-items:center;gap:5px;background:#dcfce7;color:#166534;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.open-dot::before{content:"";width:7px;height:7px;border-radius:50%;background:#16a34a}
+
+/* Strip */
+.strip{background:var(--deep);color:#fff;padding:28px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.strip-item{border-left:3px solid #f59e0b;padding-left:14px}
+.strip-item strong{display:block;font-size:.98rem;color:#fff;margin-bottom:2px}
+.strip-item span{font-size:.84rem;color:#cce0dc}
+
+section{padding:76px 0}
+.sec-head{max-width:650px;margin-bottom:32px}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);margin-bottom:8px}
+
+/* Services */
+.soft{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tab{background:#fff;border:1px solid var(--line);color:var(--muted);padding:9px 17px;border-radius:99px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .15s ease}
+.tab[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:#fff}
+
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.srv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 8px 24px -20px rgba(18,53,50,.3)}
+.srv:hover{transform:translateY(-4px);box-shadow:0 20px 36px -22px rgba(18,53,50,.35)}
+.srv[hidden]{display:none}
+.srv-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.srv-icon{width:40px;height:40px;border-radius:12px;background:#e6f4f1;color:var(--teal);display:grid;place-items:center;font-size:1.15rem}
+.srv-tag{font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:99px;background:var(--soft);color:var(--deep)}
+.srv h3{margin-bottom:8px}
+.srv p{color:var(--muted);font-size:.91rem;flex:1;margin-bottom:16px}
+.srv-foot{padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.srv-price{font-size:.82rem;font-weight:700;color:var(--teal)}
+.srv-link{font-size:.85rem;font-weight:800;color:var(--wa);text-decoration:none}
+.srv-link:hover{text-decoration:underline}
+
+/* Transparency & Team */
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 12px 28px -22px rgba(18,53,50,.3)}
+.info-list{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;font-size:.92rem;color:var(--muted)}
+.info-list li{padding-left:22px;position:relative}
+.info-list li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.doc-mini{display:grid;grid-template-columns:100px 1fr;gap:18px;align-items:center;margin-top:14px}
+.doc-mini img{width:100px;height:112px;border-radius:14px;object-fit:cover;object-position:top center;background:var(--soft)}
+
+/* Google Maps Reviews */
+.gmap-rev-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:start}
+.gmap-summary{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 14px 32px -22px rgba(18,53,50,.3)}
+.gmap-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.gmap-score-row{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.gmap-big{font-size:3rem;font-weight:800;line-height:1;color:var(--ink)}
+.gmap-stars{color:#fbbc04;font-size:1.15rem;letter-spacing:2px}
+.gmap-count{font-size:.84rem;color:var(--muted);font-weight:600}
+.bar-row{display:grid;grid-template-columns:28px 1fr 28px;align-items:center;gap:8px;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+.bar-track{height:8px;border-radius:99px;background:#eef2f1;overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;background:#fbbc04}
+.gmap-cards{display:grid;gap:14px}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 24px -20px rgba(18,53,50,.25)}
+.gcard-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.gcard-user{display:flex;align-items:center;gap:10px}
+.g-ava{width:34px;height:34px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.82rem}
+.gcard-user strong{display:block;font-size:.88rem;line-height:1.2}
+.gcard-user span{font-size:.75rem;color:var(--muted)}
+.gcard p{margin:0;font-size:.9rem;color:var(--ink)}
+
+/* Booking & Map */
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 18px 38px -26px rgba(18,53,50,.35);display:flex;flex-direction:column}
+.form-grid{display:grid;gap:14px;margin-top:18px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:6px;font-size:.85rem;font-weight:700;color:var(--deep)}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:.94rem;color:var(--ink);background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
+
+.loc-panel{background:var(--deep);color:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 38px -24px rgba(18,53,50,.45)}
+.map-frame{width:100%;height:240px;border:0;display:block;background:#cfe0dc}
+.loc-body{padding:24px 26px;flex:1;display:flex;flex-direction:column}
+.hours{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.9rem}
+.hours td{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.hours td:last-child{text-align:right;font-weight:700;color:#fcd34d}
+.fac-list{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.fac{background:rgba(255,255,255,.12);padding:4px 10px;border-radius:99px;font-size:.78rem;font-weight:600}
+
+footer{padding:32px 0 86px;text-align:center;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line)}
+.mob-bar{display:none}
+
+@media (max-width:920px){
+  .hero-grid,.trust-grid,.gmap-rev-wrap,.book-grid{grid-template-columns:1fr}
+  .hero-float{left:12px;right:12px;max-width:none;bottom:12px}
+  .srv-grid{grid-template-columns:repeat(2,1fr)}
+  .strip-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .nav-links{display:none}
+  .srv-grid,.form-row,.strip-grid{grid-template-columns:1fr}
+  .doc-mini{grid-template-columns:1fr}
+  section{padding:54px 0}
+  .mob-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:8px;border-radius:16px;border:1px solid var(--line);box-shadow:0 16px 32px -12px rgba(18,53,50,.45)}
+  .mob-bar .btn{padding:11px 12px;font-size:.86rem}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">
+  Contoh desain website <b>Dream Clinic</b> oleh Labib Nashrulhaq.
+  <a href="https://wa.me/6285720276493?text=Halo%20kak%20Labib%20%F0%9F%99%8F%20Saya%20sudah%20lihat%20contoh%20website%20Dream%20Clinic%20dan%20tertarik%20mengaktifkannya%20untuk%20klinik%20kami.%20Boleh%20minta%20info%20lengkapnya%3F" target="_blank" rel="noopener">Aktifkan website ini →</a>
+</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#atas" aria-label="Beranda Dream Clinic">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="42" height="42" rx="12" fill="#123532"/>
+        <circle cx="21" cy="21" r="10.5" stroke="#5EEAD4" stroke-width="1.8"/>
+        <path d="M19.3 15.2H22.7V19.3H26.8V22.7H22.7V26.8H19.3V22.7H15.2V19.3H19.3V15.2Z" fill="#FFFFFF"/>
+        <circle cx="30" cy="12" r="2.6" fill="#F59E0B"/>
+      </svg>
+      <span class="brand-txt">
+        <strong>Dream Clinic</strong>
+        <small>Medis • Gigi • Infus Vitamin</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi">
+      <a href="#layanan">Layanan</a>
+      <a href="#transparansi">Alur &amp; Dokter</a>
+      <a href="#ulasan">Ulasan Google</a>
+      <a href="#booking">Lokasi &amp; Daftar</a>
+    </nav>
+    <a class="btn btn-wa" href="#booking" style="padding:10px 16px;font-size:.88rem">Booking WA</a>
+  </div>
+</header>
+
+<main id="atas">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <a class="g-badge" href="https://maps.app.goo.gl/yga6LwTVT2ttQp8H6" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.8-5H1.2v3.1C3.2 21.4 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.2C.4 8.2 0 10.1 0 12s.4 3.8 1.2 5.4l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.2 2.6 1.2 6.6l4 3.1c1-2.9 3.7-4.9 6.8-4.9z"/></svg>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>4,9 (139 Ulasan Google)</span>
+        </a>
+        <h1>Klinik Medis, Gigi &amp; <em>Infus Vitamin</em> di Gegerkalong, Bandung</h1>
+        <p class="lead">Melayani Poli Umum, Poli Gigi (scaling, tambal, bleaching), Infus Imun Booster &amp; <b>Home Care ke rumah</b>, serta Cek Lab. Lokasi strategis dekat UPI dengan rincian biaya transparan di depan.</p>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="#booking">Booking Tanpa Antri via WA</a>
+          <a class="btn btn-outline" href="#layanan">Lihat Daftar Layanan</a>
+        </div>
+        <div class="hero-pills">
+          <span class="hpill"><b>✓</b> Dekat Area UPI</span>
+          <span class="hpill"><b>✓</b> Tersedia Home Care Infus</span>
+          <span class="hpill"><b>✓</b> Parkir Gratis &amp; Mushalla</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="img/dokter-2.jpg" alt="Dokter Dream Clinic tersenyum ramah" width="668" height="1002">
+        </div>
+        <div class="hero-float">
+          <div class="top">
+            <strong>Ruko Pondok Hijau, Gegerkalong</strong>
+            <span class="open-dot">Sen–Sab</span>
+          </div>
+          <span>Buka 08.00–20.00 WIB • Obat langsung tersedia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Keunggulan Dream Clinic">
+    <div class="wrap strip-grid">
+      <div class="strip-item">
+        <strong>Rincian Biaya Jelas</strong>
+        <span>Estimasi tindakan &amp; registrasi diinfokan sebelum mulai</span>
+      </div>
+      <div class="strip-item">
+        <strong>Booking WA Tanpa Antri</strong>
+        <span>Buat janji dulu agar waktu tunggu lebih singkat</span>
+      </div>
+      <div class="strip-item">
+        <strong>Ramah Mahasiswa &amp; Keluarga</strong>
+        <span>Lokasi dekat UPI dengan opsi paket &amp; promo berkala</span>
+      </div>
+      <div class="strip-item">
+        <strong>Fasilitas Nyaman</strong>
+        <span>Parkir gratis, mushalla Lt. 2, ruang menyusui &amp; air minum</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="layanan" class="soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Poli &amp; Layanan Unggulan</span>
+        <h2>Layanan Kesehatan Lengkap dalam Satu Tempat</h2>
+        <p>Pilih kategori di bawah ini, lalu klik untuk menanyakan jadwal dokter, promo aktif, atau rincian biaya langsung lewat WhatsApp.</p>
+      </div>
+
+      <div class="tabs" role="group" aria-label="Filter layanan">
+        <button class="tab" type="button" data-filter="all" aria-pressed="true">Semua Layanan</button>
+        <button class="tab" type="button" data-filter="umum" aria-pressed="false">Poli Umum &amp; Lab</button>
+        <button class="tab" type="button" data-filter="gigi" aria-pressed="false">Poli Gigi</button>
+        <button class="tab" type="button" data-filter="infus" aria-pressed="false">Infus &amp; Home Care</button>
+      </div>
+
+      <div class="srv-grid">
+        <article class="srv" data-cat="umum">
+          <div class="srv-top"><span class="srv-icon">🩺</span><span class="srv-tag">Poli Umum</span></div>
+          <h3>Konsultasi Dokter Umum &amp; Obat</h3>
+          <p>Pemeriksaan kesehatan harian (shift pagi &amp; sore) dengan penjelasan dokter yang tenang dan mudah dipahami. Obat langsung tersedia di klinik.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Tanpa antri apotek luar</span>
+            <a class="srv-link" href="#" data-ask="Konsultasi Poli Umum">Tanya Jadwal →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="gigi">
+          <div class="srv-top"><span class="srv-icon">🦷</span><span class="srv-tag">Poli Gigi</span></div>
+          <h3>Scaling, Tambal &amp; Bleaching Gigi</h3>
+          <p>Pembersihan karang gigi, penambalan rapi, hingga bleaching gigi dengan drg. Alyzha &amp; tim dokter gigi yang komunikatif. Tersedia paket hemat.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Ramah pelajar &amp; keluarga</span>
+            <a class="srv-link" href="#" data-ask="Poli Gigi (Scaling / Tambal / Bleaching)">Tanya Paket →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="infus">
+          <div class="srv-top"><span class="srv-icon">💧</span><span class="srv-tag">IV Booster</span></div>
+          <h3>Infus Imun Booster &amp; Vitamin</h3>
+          <p>Infus Vitamin C, B-Kompleks, dan Combo Booster oleh perawat berpengalaman (hati-hati &amp; minimal nyeri). Konsultasi dokter dulu sebelum infus.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Aman &amp; diawasi dokter</span>
+            <a class="srv-link" href="#" data-ask="Infus Imun Booster / Vitamin">Tanya Biaya →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="infus">
+          <div class="srv-top"><span class="srv-icon">🏠</span><span class="srv-tag">Home Service</span></div>
+          <h3>Home Care Infus ke Rumah</h3>
+          <p>Sedang lemas atau sibuk? Tim medis Dream Clinic siap datang ke rumah/kos Anda di area Bandung untuk layanan Infus Imun Booster.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Praktis di rumah</span>
+            <a class="srv-link" href="#" data-ask="Layanan Home Care Infus">Booking Home Care →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="umum">
+          <div class="srv-top"><span class="srv-icon">🧪</span><span class="srv-tag">Lab &amp; Gizi</span></div>
+          <h3>Cek Lab, MCU &amp; Konsultasi Gizi</h3>
+          <p>Pemeriksaan gula darah, tes kadar Vitamin D, Medical Check-Up (MCU), serta konsultasi gizi untuk program hidup lebih sehat.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Hasil jelas &amp; terarah</span>
+            <a class="srv-link" href="#" data-ask="Cek Lab / MCU / Konsultasi Gizi">Tanya Tarif Lab →</a>
+          </div>
+        </article>
+
+        <article class="srv" data-cat="umum">
+          <div class="srv-top"><span class="srv-icon">🛡️</span><span class="srv-tag">Imunisasi</span></div>
+          <h3>Vaksinasi Influenza &amp; Pencegahan</h3>
+          <p>Layanan vaksinasi influenza untuk menjaga daya tahan tubuh mahasiswa, pekerja, maupun keluarga. Jadwalkan lewat WhatsApp.</p>
+          <div class="srv-foot">
+            <span class="srv-price">Stok &amp; jadwal via WA</span>
+            <a class="srv-link" href="#" data-ask="Vaksinasi Influenza">Tanya Stok →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="transparansi">
+    <div class="wrap trust-grid">
+      <div class="info-card">
+        <span class="eyebrow">Transparansi Sebelum Datang</span>
+        <h2>Alur Kunjungan &amp; Ketentuan Biaya</h2>
+        <p style="color:var(--muted);font-size:.92rem;margin-top:8px">Supaya tidak ada salah paham saat pembayaran, berikut alur standar di Dream Clinic:</p>
+        <ul class="info-list">
+          <li>Disarankan konfirmasi jadwal dulu via WhatsApp (`0821-3020-0025`) agar slot dokter aman.</li>
+          <li>Layanan Infus Booster diawali konsultasi dokter singkat untuk memastikan kondisi tubuh aman.</li>
+          <li>Rincian harga paket, biaya registrasi/admin (jika ada), dan obat akan diinformasikan jelas sebelum tindakan.</li>
+          <li>Pembayaran mendukung Tunai, Kartu Debit, dan Pembayaran Seluler NFC.</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <span class="eyebrow">Tim Medis Klinik</span>
+        <h2>Ditangani Dokter &amp; Perawat Komunikatif</h2>
+        <div class="doc-mini">
+          <img src="img/dokter-1.jpg" alt="Ilustrasi tim dokter dan perawat Dream Clinic">
+          <div>
+            <h3>drg. Alyzha &amp; Tim Medis Dream Clinic</h3>
+            <p style="color:var(--muted);font-size:.9rem;margin:6px 0 0">Melayani konsultasi Poli Umum, Poli Gigi, dan tindakan infus vitamin dengan pendekatan yang sabar, teliti, dan informatif bagi pasien.</p>
+          </div>
+        </div>
+        <div class="doc-mini">
+          <img src="img/dokter-3.jpg" alt="Ilustrasi dokter shift pagi dan sore Dream Clinic">
+          <div>
+            <h3>Dokter Umum Shift Pagi &amp; Sore</h3>
+            <p style="color:var(--muted);font-size:.9rem;margin:6px 0 0">Siap membantu pemeriksaan harian, konsultasi pra-infus, dan penanganan keluhan kesehatan keluarga maupun mahasiswa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ulasan" class="soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Terverifikasi di Google Maps</span>
+        <h2>Rating 4,9 / 5 dari 139 Ulasan Pasien</h2>
+        <p>Data rating asli dari Google Maps Dream Clinic (136 ulasan bintang 5, 1 bintang 4, 2 bintang 1).</p>
+      </div>
+
+      <div class="gmap-rev-wrap">
+        <div class="gmap-summary">
+          <div class="gmap-head">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.8-5H1.2v3.1C3.2 21.4 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.2C.4 8.2 0 10.1 0 12s.4 3.8 1.2 5.4l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.2 2.6 1.2 6.6l4 3.1c1-2.9 3.7-4.9 6.8-4.9z"/></svg>
+            <strong>Google Maps Reviews</strong>
+          </div>
+          <div class="gmap-score-row">
+            <div class="gmap-big">4,9</div>
+            <div>
+              <div class="gmap-stars" aria-label="5 bintang">★★★★★</div>
+              <div class="gmap-count">Berdasarkan 139 ulasan asli</div>
+            </div>
+          </div>
+          <div class="bar-row"><span>5 ★</span><div class="bar-track"><div class="bar-fill" style="width:97.8%"></div></div><span>136</span></div>
+          <div class="bar-row"><span>4 ★</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span>1</span></div>
+          <div class="bar-row"><span>3 ★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+          <div class="bar-row"><span>2 ★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+          <div class="bar-row"><span>1 ★</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span>2</span></div>
+          <a class="btn btn-outline" style="width:100%;margin-top:16px" href="https://maps.app.goo.gl/yga6LwTVT2ttQp8H6" target="_blank" rel="noopener">Lihat 139 Ulasan di Google Maps ↗</a>
+        </div>
+
+        <div class="gmap-cards">
+          <div class="gcard">
+            <div class="gcard-top">
+              <div class="gcard-user">
+                <div class="g-ava" aria-hidden="true">G</div>
+                <div><strong>Ringkasan Ulasan Google • Infus &amp; Home Care</strong><span>Pasien Dream Clinic</span></div>
+              </div>
+              <span style="color:#fbbc04;font-size:.9rem">★★★★★</span>
+            </div>
+            <p>Banyak pasien memuji pemasangan infus yang hati-hati dan tidak sakit meski pembuluh darah kecil, serta tersedianya layanan Home Care ke rumah.</p>
+          </div>
+          <div class="gcard">
+            <div class="gcard-top">
+              <div class="gcard-user">
+                <div class="g-ava" style="background:#0d6e65" aria-hidden="true">G</div>
+                <div><strong>Ringkasan Ulasan Google • Lokasi &amp; Kenyamanan</strong><span>Pasien Dream Clinic</span></div>
+              </div>
+              <span style="color:#fbbc04;font-size:.9rem">★★★★★</span>
+            </div>
+            <p>Lokasi strategis dekat UPI (Ruko Pondok Hijau), ruang tunggu nyaman dengan air minum gratis, parkir mudah, dan tersedia mushalla di lantai 2.</p>
+          </div>
+          <div class="gcard">
+            <div class="gcard-top">
+              <div class="gcard-user">
+                <div class="g-ava" style="background:#d97706" aria-hidden="true">G</div>
+                <div><strong>Ringkasan Ulasan Google • Booking &amp; Harga</strong><span>Pasien Dream Clinic</span></div>
+              </div>
+              <span style="color:#fbbc04;font-size:.9rem">★★★★★</span>
+            </div>
+            <p>Chat WhatsApp admin cepat merespons, bisa buat janji terlebih dahulu agar tidak antri, serta harga paket promo ramah untuk mahasiswa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap book-grid">
+      <div class="panel">
+        <span class="eyebrow">Pendaftaran &amp; Home Care</span>
+        <h2>Booking Antrean atau Home Care via WA</h2>
+        <p style="color:var(--muted);font-size:.93rem;margin-top:8px">Isi formulir singkat di bawah, admin kami akan langsung konfirmasi jadwal dokter &amp; estimasi biaya total sebelum tindakan.</p>
+        <form class="form-grid" id="bkForm">
+          <label>
+            Nama Lengkap
+            <input type="text" id="pNama" placeholder="Contoh: Raka" required>
+          </label>
+          <div class="form-row">
+            <label>
+              Layanan yang Dibutuhkan
+              <select id="pLayanan">
+                <option value="Poli Umum &amp; Konsultasi">Poli Umum &amp; Konsultasi</option>
+                <option value="Infus Imun Booster / Vitamin">Infus Imun Booster / Vitamin</option>
+                <option value="Home Care Infus (Datang ke Rumah)">Home Care Infus (Datang ke Rumah)</option>
+                <option value="Poli Gigi (Scaling / Tambal / Bleaching)">Poli Gigi (Scaling / Tambal / Bleaching)</option>
+                <option value="Cek Lab / MCU / Konsultasi Gizi">Cek Lab / MCU / Konsultasi Gizi</option>
+                <option value="Vaksinasi Influenza">Vaksinasi Influenza</option>
+              </select>
+            </label>
+            <label>
+              Rencana Jam Kunjungan
+              <select id="pJam">
+                <option value="Pagi (08.00 – 12.00)">Pagi (08.00 – 12.00)</option>
+                <option value="Siang (12.00 – 16.00)">Siang (12.00 – 16.00)</option>
+                <option value="Sore/Malam (16.00 – 20.00)">Sore/Malam (16.00 – 20.00)</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Catatan / Alamat (jika pilih Home Care)
+            <textarea id="pCatatan" rows="2" placeholder="Contoh: Tanya promo scaling / alamat home care di Gegerkalong"></textarea>
+          </label>
+          <button type="submit" class="btn btn-wa" style="width:100%;margin-top:4px">Kirim Booking ke WhatsApp</button>
+        </form>
+      </div>
+
+      <div class="loc-panel">
+        <iframe class="map-frame" title="Peta Lokasi Dream Clinic Gegerkalong Bandung" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Dream%20Clinic%20Ruko%20Pondok%20Hijau%20Gegerkalong%20Bandung&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+        <div class="loc-body">
+          <span class="eyebrow" style="color:#fcd34d">Lokasi &amp; Jam Praktik</span>
+          <h3>Dream Clinic — Gegerkalong</h3>
+          <p style="font-size:.92rem;color:#cce0dc;margin:6px 0 12px">Ruko Pondok Hijau, Jl. Pinus Raya Bar. Blok E01-F, Gegerkalong, Kec. Sukasari, Kota Bandung 40153</p>
+          <div class="fac-list">
+            <span class="fac">Parkir Gratis</span>
+            <span class="fac">Mushalla Lt. 2</span>
+            <span class="fac">Ruang Menyusui</span>
+            <span class="fac">Debit &amp; NFC</span>
+          </div>
+          <table class="hours" aria-label="Jam buka Dream Clinic">
+            <tr><td>Senin – Sabtu</td><td>08.00 – 20.00 WIB</td></tr>
+            <tr><td>Minggu</td><td>Tutup</td></tr>
+            <tr><td>WhatsApp / Telepon</td><td>0821-3020-0025</td></tr>
+          </table>
+          <a class="btn btn-outline" style="width:100%;margin-top:auto;border-color:#5eead4;background:transparent;color:#fff" href="https://maps.app.goo.gl/yga6LwTVT2ttQp8H6" target="_blank" rel="noopener">Buka Rute di Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="mob-bar">
+  <a class="btn btn-wa" href="#booking">Booking WA</a>
+  <a class="btn btn-outline" href="https://maps.app.goo.gl/yga6LwTVT2ttQp8H6" target="_blank" rel="noopener">Rute Maps ↗</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr">2026</span> Dream Clinic • Ruko Pondok Hijau, Gegerkalong, Bandung<br>
+    <small>Contoh desain website klinik oleh Labib Nashrulhaq.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var WA_NO = "6282130200025";
+  var y = document.getElementById("yr");
+  if (y) y.textContent = new Date().getFullYear();
+
+  var tabs = document.querySelectorAll(".tab");
+  var cards = document.querySelectorAll(".srv");
+  tabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      var f = tab.dataset.filter;
+      tabs.forEach(function(t){ t.setAttribute("aria-pressed", String(t === tab)); });
+      cards.forEach(function(c){
+        c.hidden = !(f === "all" || c.dataset.cat === f);
+      });
+    });
+  });
+
+  document.querySelectorAll("[data-ask]").forEach(function(a){
+    a.href = "https://wa.me/" + WA_NO + "?text=" + encodeURIComponent("Halo Dream Clinic, saya ingin bertanya jadwal dan rincian biaya untuk layanan: " + a.dataset.ask + ". Terima kasih.");
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  var form = document.getElementById("bkForm");
+  if (form) {
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var nama = document.getElementById("pNama").value.trim();
+      var layanan = document.getElementById("pLayanan").value;
+      var jam = document.getElementById("pJam").value;
+      var cat = document.getElementById("pCatatan").value.trim();
+      var msg = "Halo Dream Clinic, saya ingin booking layanan:\n"
+        + "• Nama: " + nama + "\n"
+        + "• Layanan: " + layanan + "\n"
+        + "• Rencana Jam: " + jam
+        + (cat ? "\n• Catatan: " + cat : "");
+      window.open("https://wa.me/" + WA_NO + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+    });
+  }
+})();
+</script>
+</body>
+</html>
